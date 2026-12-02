@@ -1,0 +1,1448 @@
+{
+  "notes": [
+    "Sources: /tmp/participant.txt and /tmp/facilitator.txt (pdftotext -layout extractions of the 82-page participant booklet and the facilitator booklet). Both files were read in full.",
+    "Blank answers: the printed Answer Key (participant p.85) has no extractable text in either file -- both extractions end at the Dream Team descriptions, and the Appendix pages for the Abuse Policy (p.83), Leadership Honor Code (p.84) and Answer Key (p.85) are listed in the Table of Contents but contain no extracted text. Every blank answer below was therefore taken from the filled-in facilitator booklet, which matches the participant booklet line for line except for the filled blanks.",
+    "Spiritual Gifts assessment mapping: the scoring grid on p.47 lost its column alignment in extraction, so the gift for each statement could not be read off the grid. The mapping used here follows the booklet's own ordering: the 72 statements run through gifts A-X in order three times (statements 1-24 = A-X, 25-48 = A-X, 49-72 = A-X), so each gift has exactly three statements. Every statement's content also fits its assigned gift. This should be spot-checked against a printed copy before launch.",
+    "DISC diagram: preserved as printed -- D (Dominance, Task) at top, I (Influence, People) at right, C (Conscientiousness) at left labelled '(Introvert)' and S (Steadiness) at bottom labelled '(Extrovert)' in the extraction. That labelling looks swapped against standard DISC diagrams, but it is what the PDF extraction shows.",
+    "Garbled extraction corrected from context: in stepONE 'Disc / over Purpose' is read as 'Discover Purpose'; the Connect Groups URL is printed in the booklet as 'www.spiritoflifekearney.com/minsitries' (sic) and is preserved as printed.",
+    "Leader Declaration: no signature or date lines appear for it in either extracted booklet, so the declaration text is given exactly as printed with no invented signature lines.",
+    "Not carried into this JSON (no slot in the required structure): the Appendix 'Spirit of Life Is...', the full Statement of Faith, 'Spirit of Life Believes In...', the Planning and Personal Progression towards the Mission, the Abuse Policy and the Leadership Honor Code. The Statement of Faith is referenced from stepONE (see 'Becoming a Member of Spirit of Life').",
+    "The 'Check my answers' blanks use the facilitator booklet's exact wording and capitalisation (e.g. 'Our City and surrounding communities'). Grading should compare case-insensitively and ignore extra whitespace."
+  ],
+  "stepOne": {
+    "title": "Discover Your Church",
+    "intro": "Explore the ministry of Spirit of Life Church and find out how to connect with our church. Spirit of Life's Discover Track guides you to discover your redemptive purpose and live the life God created for you. Discover Track is made up of four steps that equip you to 1) connect to the church, 2) discover the strengths of your purposeful design, 3) develop your personal leadership, and 4) use your God-given gifts to make a difference in the lives of others.",
+    "sections": [
+      {
+        "heading": "Spirit of Life Story",
+        "body": "The ministry of Spirit of Life traces its roots to a revival crusade organized in Kearney, Nebraska in July of 1929. Evangelist T.C. Newby was being used of God to impact cities and towns throughout western and central Nebraska. The evangelist had rented the Kearney Opera House where he hung his large oil-painted prophetic chart in the front of the building to attract attention. Crowds were attracted to this dynamic presentation of the gospel of Christ and soon a large tent was purchased for meetings that carried on through August. Many individuals came to know Christ as Savior, were healed, and filled with the Holy Spirit. From that move of God, a new Open Bible church was organized in August of that year. This church ministered faithfully to the city for nearly 67 years before closing and selling its property in the summer of 1996.\n\nIn September of that same year, Greg and Kathleen Mast felt a strong mandate from God to restart the church as a new Open Bible Church. It was given the name Spirit of Life. The first service was held in October and Spirit of Life soon had a growing group meeting at the Student Union on the campus of the University of Nebraska in Kearney. In October of 2000, the church rented facilities at Sunrise Middle School and continued to grow and see people touched by Christ. In September of 2002, Spirit of Life made its third move to Horizon Middle School and met there for almost three years. Property was purchased on Dove Hill Avenue for a permanent location for the church, and the first phase of the building project began in the spring of 2004. On May 22, 2005, Spirit of Life held its first service on Dove Hill.\n\nThe call of God on this new church was actually birthed in the mountains of Crested Butte, Colorado. A five-day period was set aside to seek God's direction for the new church being birthed in Kearney. God spoke eight words prophetically into our spirits during those days of seeking and prayer. We felt Him clearly say to us: 'I want you to be there for families.' Families are who we are trying to reach at Spirit of Life. Since children and youth are a part of families, we have from the beginning, worked to include and minister to them. God spoke these words clearly to us: 'If you take care of my kids, I'll take care of your church.'\n\nJonathan and Becky Lumbard moved to Kearney, Nebraska in July 2010 to be a part of Spirit of Life. Jonathan came on staff as the Leadership Pastor with the responsibilities of youth, college age, young adults, and co-leading School of the Spirit with his wife Becky. His responsibility was to raise up emerging leaders in the local church. Then in March 2015, Jonathan and Becky accepted the calling of God to be the Lead Pastors of Spirit of Life following Pastor Greg and Kathleen's retirement.",
+        "blanks": []
+      },
+      {
+        "heading": "Why We Exist",
+        "body": "Why We Exist: To develop and send out fully transformed followers of Jesus Christ.\n\nHow We Do It: We help every generation Encounter the presence of God, to Grow in their walk with God, and Release their gifts from God to the world around them.\n\nOur Core Values: Valuing Presence; Displaying Honor; Seeking Freedom; Pursuing Growth; Choosing Servanthood.",
+        "blanks": []
+      },
+      {
+        "heading": "Our Prayer for You",
+        "body": "\"I keep asking that the God of our Lord Jesus Christ, the glorious Father, may give you the Spirit of wisdom and revelation, so that you may know Him better. I pray that the eyes of your heart may be enlightened in order that you may know the hope to which He has called you, the riches of His glorious inheritance in His holy people.\" Ephesians 1:17-18\n\nOur spiritual journey consists of three steps:\n\n1. ENCOUNTER -- '(I pray)... that you may know Him better (personally).' Ephesians 1:17-18. 'And this is eternal life, that they may know You, the only true God, and Jesus Christ whom You have sent.' John 17:3. 'Not everyone who says to me, 'Lord, Lord,' will enter the kingdom of heaven, but only he who does the will of my Father who is in heaven. Many will say to me on that day, 'Lord, Lord, did we not prophesy in Your name, and in Your name drive out demons and perform many miracles?' Then I will tell them plainly, 'I never knew you.' ' Matthew 7:21-23.\n\n2. GROW -- The Great Commandment: 'Jesus replied, 'Love the Lord your God with all your heart and with all your soul and with all your mind.' This is the first and greatest commandment. And the second is like it: 'Love your neighbor as yourself.' All the Law and the Prophets hang on these two commandments.' Matthew 22:37-40 NIV. Find Freedom: '(I pray)... that the eyes of your heart may be enlightened (focused and clear).' Ephesians 1:17-18. 'Therefore confess your sins to each other and pray for each other so that you may be healed.' James 5:16. Discover Purpose: '(I pray)... that you may know the hope to which He has called you.' Ephesians 1:17-18. 'We have different gifts, according to the grace given us.' Romans 12:6. 'All of you together are Christ's body, and each of you is a part of it.' 1 Corinthians 12:27 NLT.\n\n3. RELEASE -- 'But we have this treasure in jars of clay to show that this all-surpassing power is from God and not from us.' 2 Corinthians 4:7 NIV. 'This is to my Father's glory, that you bear much fruit, showing yourselves to be my disciples. I have told you this so that my joy may be in you and that your joy may be complete.' John 15:8, 11. 'God has given gifts to each of you from His great variety of spiritual gifts. Use them well to serve one another.' 1 Peter 4:10 NLT. The Great Commission: 'Therefore go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, and teaching them to obey everything I have commanded you...' Matthew 28:19-20.",
+        "blanks": [
+          {
+            "id": "s1-1",
+            "before": "1. ",
+            "after": "",
+            "answer": "ENCOUNTER"
+          },
+          {
+            "id": "s1-2",
+            "before": "2. ",
+            "after": "",
+            "answer": "GROW"
+          },
+          {
+            "id": "s1-3",
+            "before": "3. ",
+            "after": "",
+            "answer": "RELEASE"
+          }
+        ]
+      },
+      {
+        "heading": "Encounter God: Sunday Services",
+        "body": "Sunday mornings are designed to provide a weekly passionate connection with the presence of God and life changing revelation in the Word of God. Through Fire by Night Prayer & Worship and other planned gatherings, we create sacred spaces for people to encounter the Lord deeply, hear His voice, and be transformed by His Presence.\n\nWe consider reaching people who do not know God personally to be one of our greatest responsibilities. Our Sunday services are for people at all stages in their spiritual journey but are sensitive to those who do not yet have a genuine relationship with God.",
+        "blanks": [
+          {
+            "id": "s1-4",
+            "before": "",
+            "after": "",
+            "answer": "Sunday Services"
+          }
+        ]
+      },
+      {
+        "heading": "Our Sunday Services Focus on Four Values",
+        "body": "1. Celebration -- We believe church should be enjoyable. 'I was glad when they said to me, 'Let us go into the house of the Lord.' ' Psalm 122:1 NKJV.\n\n2. Inspiration -- We believe church should be a place where people experience God's presence. 'But...when some unbelievers or ordinary people come in, they will be convinced of their sin by what they hear. They will be judged by all they hear, their secret thoughts will be brought into the open, and they will bow down and worship God, confessing, 'Truly God is here among you!' ' 1 Corinthians 14:24-25 GNT.\n\n3. Preparation -- We believe church should be a place where people learn how the Bible applies to their daily lives. 'So Christ Himself gave the apostles, the prophets, the evangelists, the pastors and teachers, to equip His people for works of service, so that the body of Christ may be built up.' Ephesians 4:11-12.\n\n4. Salvation -- We believe church should be a place where people can accept Jesus as their Lord and Savior. ''Everyone who calls on the name of the Lord will be saved.' But how can they call on Him to save them unless they believe in Him? And how can they believe in Him if they have never heard about Him? And how can they hear about Him unless someone tells them?' Romans 10:13-14 NLT.",
+        "blanks": [
+          {
+            "id": "s1-5",
+            "before": "1. ",
+            "after": " -- We believe church should be enjoyable.",
+            "answer": "Celebration"
+          },
+          {
+            "id": "s1-6",
+            "before": "2. ",
+            "after": " -- We believe church should be a place where people experience God's presence.",
+            "answer": "Inspiration"
+          },
+          {
+            "id": "s1-7",
+            "before": "3. ",
+            "after": " -- We believe church should be a place where people learn how the Bible applies to their daily lives.",
+            "answer": "Preparation"
+          },
+          {
+            "id": "s1-8",
+            "before": "4. ",
+            "after": " -- We believe church should be a place where people can accept Jesus as their Lord and Savior.",
+            "answer": "Salvation"
+          }
+        ]
+      },
+      {
+        "heading": "How We Share Christ with Others",
+        "body": "\"Go out into the country...and urge anyone you find to come, so that the house will be full.\" Luke 14:23 TLB. As we continue to reach people far from God, every one of us can do our part by following these four principles: Accept the personal Responsibility. Build a personal Relationship. Share your personal Story. Give a personal Invitation.",
+        "blanks": [
+          {
+            "id": "s1-9",
+            "before": "Accept the personal ",
+            "after": ".",
+            "answer": "Responsibility"
+          },
+          {
+            "id": "s1-10",
+            "before": "Build a personal ",
+            "after": ".",
+            "answer": "Relationship"
+          },
+          {
+            "id": "s1-11",
+            "before": "Share your personal ",
+            "after": ".",
+            "answer": "Story"
+          },
+          {
+            "id": "s1-12",
+            "before": "4. Give a personal ",
+            "after": ".",
+            "answer": "Invitation"
+          }
+        ]
+      },
+      {
+        "heading": "In Our City, Our Nation, and Our World",
+        "body": "\"You will be my witnesses in Jerusalem, and in all Judea and Samaria, and to the ends of the earth.\" Acts 1:8. In addition to our efforts during Sunday services, we are focused on reaching people in three key places designated by Jesus:\n\n1. 'In Jerusalem' -- Our City and surrounding communities. 'Real religion, the kind that passes muster before God the Father, is this: Reach out to the homeless and loveless in their plight.' James 1:27 MSG. The primary way we reach our cities is through our Sunday services and outreaches.\n\n2. 'In Judea and Samaria' -- Our Nation. 'As they traveled from town to town, they presented the simple guide lines the Jerusalem apostles and leaders had come up with. That turned out to be most helpful. Day after day the congregations became stronger in faith and larger in size.' Acts 16:4-5 MSG. The primary way we reach our nation is by being a part of Open Bible Churches. We support the work of Open Bible nationally through monthly financial support.\n\n3. 'To the ends of the earth' -- Our World. 'And then he told them, 'Go into all the world and preach the Good News to everyone.' ' Mark 16:15 NLT. The primary way we reach our world is through Global Missions giving, supporting specific missionaries, and sending people on short term missions trips.",
+        "blanks": [
+          {
+            "id": "s1-13",
+            "before": "1. \"In Jerusalem\" ",
+            "after": "",
+            "answer": "Our City and surrounding communities"
+          },
+          {
+            "id": "s1-14",
+            "before": "2. \"In Judea and Samaria\" ",
+            "after": "",
+            "answer": "Our Nation"
+          },
+          {
+            "id": "s1-15",
+            "before": "3. \"To the ends of the earth\" ",
+            "after": "",
+            "answer": "Our World"
+          }
+        ]
+      },
+      {
+        "heading": "How You Can Participate",
+        "body": "1. Pray -- Pray that we might reach people in each of these areas with the Good News of Jesus. 'Then He said to His disciples, 'The harvest is plentiful but the workers are few. Ask the Lord of the harvest, therefore, to send out workers into His harvest field.' ' Matthew 9:37-38.\n\n2. Give -- Give your time and resources to reach people for Christ. 'Do not store up for yourselves treasures on earth, where moths and vermin destroy, and where thieves break in and steal. But store up for yourselves treasures in heaven, where moths and vermin do not destroy, and where thieves do not break in and steal. For where your treasure is, there your heart will also be.' Matthew 6:19-21.\n\n3. Go -- Go to our cities, nation, and world to serve others and show people the love of God. 'Then I heard the voice of the Lord saying, 'Whom shall I send? And who will go for us?' And I said, 'Here am I. Send me!' He said, 'Go and tell this people...' ' Isaiah 6:8-9.",
+        "blanks": [
+          {
+            "id": "s1-16",
+            "before": "1. ",
+            "after": " -- Pray that we might reach people in each of these areas with the Good News of Jesus.",
+            "answer": "Pray"
+          },
+          {
+            "id": "s1-17",
+            "before": "2. ",
+            "after": " -- Give your time and resources to reach people for Christ.",
+            "answer": "Give"
+          },
+          {
+            "id": "s1-18",
+            "before": "3. ",
+            "after": " -- Go to our cities, nation, and world to serve others and show people the love of God.",
+            "answer": "Go"
+          }
+        ]
+      },
+      {
+        "heading": "Grow in Your Walk with God: Connect Groups",
+        "body": "We believe life change happens in the context of relationships. Connect Groups bring people together, give an opportunity for deeper growth and discipleship, and provide a safe environment to find freedom in our walk with God. God created us to live in community with others, and it is only then that we can experience the full life He intends for us.\n\nConnect Groups provide three things:\n\n1. A place to Connect with others. 'Yes, whatever a person is like, I try to find common ground with him so he will let me tell him about Christ and let Christ save him.' 1 Corinthians 9:22 TLB. We were not made to do life alone. God created us for community, and Connect Groups provide a place for you to connect with others, share life, and grow in faith together.\n\n2. A place to Protect each other. 'We know what real love is because Jesus gave up His life for us. So we also ought to give up our lives for our brothers and sisters.' 1 John 3:16 NLT. When we do life together, our problems become smaller as God uses others to bring support and encouragement to our lives. Connect Groups become a place where others don't just know your name but care about what is happening in your life and want to support you in your spiritual journey.\n\n3. A place to Grow together. 'As iron sharpens iron, so one person sharpens another.' Proverbs 27:17. We believe every person is created with God-given potential to make a difference in the world. Connect Groups are a place you can grow with others to become more like Jesus and reach the potential God has put inside you.\n\nSpirit of Life Connect Groups Model: We base our Connect Groups model on the early church as described in the Bible in the book of Acts. In Acts, you can read about how small group meetings in homes and in the temple courts helped lay the foundation for tremendous growth in the first church in Jerusalem. 'Day after day, in the temple courts and from house to house, they never stopped teaching and proclaiming the good news that Jesus is the Messiah.' Acts 5:42. 'You know that I have not hesitated to preach anything that would be helpful to you but have taught you publicly and from house to house.' Acts 20:20.\n\nThree things to know about Spirit of Life Connect Groups:\n\n1. There are three semesters every year. Life flows in seasons, and we want to make it easy for you to be in the right Connect Group in each season. This is why we have new groups that start and stop at various times in the year. Think of it like on and off ramps. Winter/Spring - 13 weeks, January - May; Summer - Occasional, June - August; Fall - 13 weeks, September - December.\n\n2. Everyone can join a Connect Group. Our hope is for every person at Spirit of Life to be connected in meaningful community through a Connect Group. With so many groups to choose from, we are confident there is a group that is a great fit for you. You can find what groups we have to offer online at www.spiritoflifekearney.com/minsitries or contact the church office for more information.\n\n3. Anyone can host a Connect Group. We believe hosting a Connect Group is simple because we all have something to offer others. Whether it's something you are passionate about, an experience you've had that can help others, or an area in which you are looking to grow, hosting a group is a great way to bring people together in meaningful community. To learn more about becoming a Connect Group leader, attend Connect Group Leadership Training at Step Four of the Discover Track. Even if you're not sure if you're ready to host a group, we invite you to come to a training.",
+        "blanks": [
+          {
+            "id": "s1-19",
+            "before": "A. ",
+            "after": "",
+            "answer": "Connect Groups"
+          },
+          {
+            "id": "s1-20",
+            "before": "1. A place to ",
+            "after": " with others.",
+            "answer": "Connect"
+          },
+          {
+            "id": "s1-21",
+            "before": "2. A place to ",
+            "after": " each other.",
+            "answer": "Protect"
+          },
+          {
+            "id": "s1-22",
+            "before": "3. A place to ",
+            "after": " together.",
+            "answer": "Grow"
+          }
+        ]
+      },
+      {
+        "heading": "Grow: Discover Track",
+        "body": "Spirit of Life's Discover Track guides you to discover your redemptive purpose and live the life God created for you. Discover Track is made up of four steps that equip you to 1) connect to the church, 2) discover the strengths of your purposeful design, 3) develop your personal leadership, and 4) use your God-given gifts to make a difference in the lives of others. These are the next steps in your journey to Encounter God, Grow in your walk with God, and Release your gift from God in the world around you.\n\n'Let us move beyond the elementary teachings about Christ and be taken forward to maturity.' Hebrews 6:1. 'I have come that they may have life, and have it to the full.' John 10:10.\n\nstepONE - Discover Your Church: Explore the ministry of Spirit of Life and find out how to connect with our church.\n\nstepTWO - Discover Your Design: Dive into the details of your personality, discover your gifts, and see how your design reveals your purpose in life and your best fit in ministry.\n\nstepTHREE - Discover Your Leadership: Find out what it means to be a leader at Spirit of Life and learn how you can strengthen your character and gifting to fulfill your leadership potential.\n\nstepFOUR - Discover Your Team: Connect to the opportunities available at Spirit of Life to live out your purpose and serve others by using your God-given gifts.",
+        "blanks": [
+          {
+            "id": "s1-23",
+            "before": "B. ",
+            "after": "",
+            "answer": "Discover Track"
+          },
+          {
+            "id": "s1-24",
+            "before": "stepONE - ",
+            "after": ": Explore the ministry of Spirit of Life and find out how to connect with our church.",
+            "answer": "Discover Your Church"
+          },
+          {
+            "id": "s1-25",
+            "before": "stepTWO - ",
+            "after": ": Dive into the details of your personality, discover your gifts, and see how your design reveals your purpose in life and your best fit in ministry.",
+            "answer": "Discover Your Design"
+          },
+          {
+            "id": "s1-26",
+            "before": "stepTHREE - ",
+            "after": ": Find out what it means to be a leader at Spirit of Life and learn how you can strengthen your character and gifting to fulfill your leadership potential.",
+            "answer": "Discover Your Leadership"
+          },
+          {
+            "id": "s1-27",
+            "before": "stepFOUR - ",
+            "after": ": Connect to the opportunities available at Spirit of Life to live out your purpose and serve others by using your God-given gifts.",
+            "answer": "Discover Your Team"
+          }
+        ]
+      },
+      {
+        "heading": "Grow: Growth Partners",
+        "body": "The Goal: For people to grow in their walk with God through deep meaningful relationships with people who are just a little further down the road than they are. The idea is that 2 or 3 people will meet for an hour or more once a week, building relationship, trust, and accountability.\n\nTime Frame: This will take place during the Connect Group schedule and rhythm. At the end of the Connect Group schedule, Growth Partners should have an open and honest discussion about ending the Growth Partner relationship or continuing, either through the break or restarting after the break.\n\nGeneral Outline: Spiritual Disciplines check in (Growth Partner question cards), Accountability check in (confession, also on the Growth Partner cards), Growth check in (books, personal goals). The more mature believer can decide if it's best for them to be confessing to their Growth Partners or if that is best saved for their own accountability partner. Growth Partners are challenged to engage in learning together, by reading one of the books listed below or another reputable Christian growth book and checking in on the content weekly.\n\nGrowth Partners should be of the same gender and either should feel free to end the partnership at any time.",
+        "blanks": [
+          {
+            "id": "s1-28",
+            "before": "C. ",
+            "after": "",
+            "answer": "Growth Partners"
+          }
+        ]
+      },
+      {
+        "heading": "Grow: Roundtable Discussions",
+        "body": "Growing together with Jesus at the center. Less lecture. More discussion.\n\nLooking for an opportunity to learn, grow, and be equipped spiritually and at the same time build connections with likeminded people? Spirit of Life's 'Roundtable Discussions' are for you! Think of it like group discipleship or coaching. Every week there will be a 10-15 minute presentation of the topic we're looking at, and then a question and answer time with group discussion. There is a different theme and topic each week, which allows you to attend every week if you'd like or pick and choose which topics resonate with you the most. They don't build on each other so you don't have to worry about missing out. Come as often as you like. We don't meet if there is a 5th Tuesday of the month.\n\nFirst Tuesdays: Healthy Relationships -- 'Keep the relationship bigger than the problem.' Danny Silk. Unless you never interact with people the truth is that you need to grow in healthy relationships. Come to this Roundtable to learn principles that help cultivate healthy relationships like: resolving conflict, better communication, and healthy boundaries.\n\nSecond Tuesdays: Living Supernaturally -- We strongly believe that Holy Spirit still empowers people today not only to live a holy life, but also to do supernatural things that advance His kingdom. We will talk about gifts of the Spirit including the sometimes controversial subjects like speaking in tongues and prophecy. We will talk about experiencing the presence of God, but most of all we will learn about Living Supernaturally.\n\nThird Tuesdays: Leadership -- 'Everyone wins when the leader gets better.' Craig Groeschel. We are going to learn and discuss leadership principles that you can apply to your everyday life. If you are leading one person you are a leader. However, someone said 'if you think you are a leader and you look behind and no one is following then you're just out for a walk.' Come to this Roundtable to grow in your personal leadership.\n\nFourth Tuesdays: Ask Anything -- What does the Bible have to say about that? We're going to have discussions about hard or complicated concepts in the Bible aren't always easy to tease out on Sunday mornings. We're also going to talk about what the Bible has to say about things in our culture that could be hot buttons. The truth is that the Bible informs a lot of our deep questions if we're willing to do the hard work of wrestling with and praying through scripture. 'Do your best to present yourself to God as one approved, a worker who does not need to be ashamed and who correctly handles the word of truth.' 2 Timothy 2:15 (NIV).\n\nFifth Tuesdays: OFF Week.",
+        "blanks": [
+          {
+            "id": "s1-29",
+            "before": "C. ",
+            "after": "",
+            "answer": "Roundtable Discussions"
+          }
+        ]
+      },
+      {
+        "heading": "Grow: INSTE",
+        "body": "What if there was a class that could teach you to be a disciple of Jesus Christ and help you grow in your understanding of the Word of God? INSTE (Institute of Theology by Extension), is a two level course that raises up disciples of Christ and prepares leaders for service in the church.\n\nLevel 1 is designed to help people find their place in the body of Christ and firmly root them in the word of God. Level 1 is also the pathway for those interested in becoming credentialed pastors in Open Bible Churches. Level 2 is designed to raise up leaders for service in the local church.\n\nLevel 1 consists of 4 courses with each course being 15 weeks long. The class is offered here at Spirit of Life, which means you don't have to 'go away' to school. All you need is an INSTE textbook and your Bible! (You can take courses online as well) Every week there are 5 days of lessons that you complete on your own time and one group meeting to discuss what you've learned. There are lesson exams each week and a final exam at the end of the course. These are designed to help you discover how well you absorbed and learned the material. Each course in Level 1 costs $96. The cost of the first course will be covered by the church for those who are part of Spirit of Life Church Family.",
+        "blanks": [
+          {
+            "id": "s1-30",
+            "before": "D. ",
+            "after": "",
+            "answer": "INSTE"
+          }
+        ]
+      },
+      {
+        "heading": "Release Your Gift from God: Dream Team",
+        "body": "All of us were created by God to make a difference in the world around us. God has a place for you where your unique abilities and passions can impact the lives of others. We believe your life will never make sense until you find, develop, and fulfill your purpose.\n\n'For we are God's handiwork, created in Christ Jesus to do good works, which God prepared in advance for us to do.' Ephesians 2:10.\n\n'However, I consider my life worth nothing to me, if only I may finish the race and complete the task the Lord Jesus has given me.' Acts 20:24.\n\n'Now God gives us many kinds of special abilities...and there are different kinds of service to God [ministry]...All of you together are the one Body of Christ and each of you is a separate and necessary part of it.' 1 Corinthians 12:4-5, 27 TLB.\n\nAt Spirit of Life: We believe there is no great divide between the 'ministers' and the 'congregation.' Everyone has something they can do to impact the lives of others in the Kingdom of God. From our perspective, every member of Spirit of Life Church is a minister, every person is gifted in some area, and every task is important. Discover what you do well, and take steps to use your gifts to make a difference.\n\nYou can start by joining our Dream Team in Step Four of Discover Track!",
+        "blanks": [
+          {
+            "id": "s1-31",
+            "before": "",
+            "after": "",
+            "answer": "Dream Team"
+          }
+        ]
+      },
+      {
+        "heading": "What Is the Governmental Structure of Spirit of Life?",
+        "body": "\"We are a pastor led, elder governed church endeavoring to equip saints to do the work of the ministry.\"\n\nWe are organized under what is referred to as the congregational form of government. That means, the members of the church elect a Pastor, ratify members of the Board of Elders, and make decisions on serious matters like the purchase of land and bylaw changes. This lays the foundation for our Pastor led, Elder governed church.\n\nAt Spirit of Life our members vote on four things: The Lead Pastor who will lead our church; The Elders who will govern our church; Major indebtedness like the purchase of land or buildings; Changes in the church bylaws. The church has an annual meeting to ratify elders and conduct any business of the church requiring congregational approval. Special meetings may be called when such needs arise.\n\nThe Lead Pastor is elected by the congregation and serves the body by being the executive director of the fellowship. He provides overall leadership and is responsible for the day to day function of the church. He is in an accountability relationship with the Board of Elders.\n\nOur Board of Elders, along with the Lead Pastor, provides general oversight of the church, but is especially concerned with the spiritual development and overall direction of the church.\n\nThe Financial Committee, appointed by our Board of Elders, provides oversight and accountability of the financial matters of the church.\n\nThe pastoral staff, support staff, and leadership is appointed by the Elders upon the recommendation of the Lead Pastor.",
+        "blanks": []
+      },
+      {
+        "heading": "What Is Our Affiliation at Spirit of Life Church?",
+        "body": "We are affiliated with a cooperative fellowship of churches called 'Open Bible Churches'. Our movement was formed as a result of a fresh outpouring of the Holy Spirit that began in 1901. It first occurred in a Methodist Bible College in Topeka, Kansas but moved into various denominational churches. This move of the Holy Spirit became characterized by the most notorious behavior of 'speaking in tongues.' Two revival movements rose up during this outpouring. One began in Eugene, Oregon in 1919 and the other in Des Moines, Iowa in 1932. They joined to form Open Bible Churches in 1935 with the national office located in Des Moines. Today Open Bible has churches throughout the United States and in 48 countries of the world.",
+        "blanks": []
+      },
+      {
+        "heading": "Church Finances",
+        "body": "\"Every Sunday each of you make an offering and put it in safe keeping. Be as generous as you can. When I get there you'll have it ready, and I won't have to make a special appeal.\" 1 Corinthians 16:1-4 MSG.\n\nAt Spirit of Life, we practice tithing for the support of Christ's body, the church, as God commands. We recognize that giving 10% of our income is the Biblical standard for giving.\n\n'Be sure to set aside a tenth of all that your fields produce each year.' Deuteronomy 14:22-26.\n\n'Bring the whole tithe into the storehouse, that there may be food in my house. Test me in this,' says the Lord Almighty, 'and see if I will not throw open the floodgates of heaven and pour out so much blessing that there will not be room enough to store it.' Malachi 3:10.\n\nGiving is one of the central themes in the Bible. Jesus talked more about this subject than Heaven, Hell, or prayer. To understand what it means to be a Christ-follower, we must also understand what it means to be a giver.\n\n1. Tithe -- The tithe, or 'first fruits', of our labor/income belong to God. We find this principle all through God's Word. Tithing, giving God the first 10% of our income to the local church, is the primary, practical way we acknowledge that God is first. (Proverbs 3:9-10)\n\n2. Offerings -- An offering is giving over and above the tithe. The Bible says that by giving generously, we are able to 'take hold of the life that is truly life.' You aren't really living unless you are freely giving. (1 Timothy 6:18-19)\n\n3. The Gift of Giving -- The gift of giving is a spiritual gift that God gives to some people. (Romans 12:8) It is a Spirit-given capacity and desire to serve God by giving of your material resources, far beyond the tithe, to further the work of God.\n\nMany people love to give to God and as they do, they want to feel confident in the organization through which they give. At Spirit of Life, we want people to understand they are giving to God through the church, not to the church. As we openly share the honesty, integrity, and spiritual values that guide the financial practices of Spirit of Life, we believe people can focus on what God is calling them to give and trust that He is leading our church to steward it well. The giving of tithes and offerings is worship to Jesus and an expression of the relationship between the individual giver and the Lord.",
+        "blanks": []
+      },
+      {
+        "heading": "Becoming a Member of Spirit of Life",
+        "body": "\"You are a member of God's very own family ...and you belong in God's household with every other Christian\" Ephesians 2:19 (TLB).\n\nKey Truths:\n\n* The church is a family of Christian people demonstrating life under the Lordship of Christ. (Colossians 1:17-18)\n\n* God expects you to be members of a church family. (Hebrews 10:25)\n\n* Your purpose and your gifts are designed at some level to be connected with a church family.\n\nWhat it means to be a Member: The difference between attendees and members can be summed up in one word: Commitment. Not a commitment to an institution, but to each other!\n\nWe ask you to commit to membership for four reasons:\n\n1. A Biblical reason: Christ is committed to the church. 'Christ loved the church and gave himself up for her.' Ephesians 5:25.\n\n2. A Cultural reason: It is an antidote to our society. We live in an age where very few want to be committed to anything ... a job ... a marriage ... a country. We chose to swim against the current and deeply commit to each other. It is an unselfish decision. Commitment always builds character.\n\n3. A Practical reason: It defines who can be counted on. Every team must have a roster. Every school must have an enrollment. Every business has a payroll. Every army has an enlistment. Even our country takes a census and requires voter registration. Membership identifies our family.\n\n4. A Personal reason: It produces spiritual growth. The New Testament places a major emphasis on the need for Christians to be accountable to each other for spiritual growth. Accountability is able to happen when you're committed to a specific church family.\n\nWhat is Expected of Me as a Member? At Spirit of Life we never ask our members to do more than the Bible clearly teaches. We only expect our members to do what the Bible expects every Christian to do. These responsibilities are spelled out in the Membership Covenant.",
+        "blanks": [
+          {
+            "id": "s1-32",
+            "before": "The church is a ",
+            "after": " of Christian people demonstrating life under the Lordship of Christ.",
+            "answer": "family"
+          },
+          {
+            "id": "s1-33",
+            "before": "God expects you to be ",
+            "after": " of a church family.",
+            "answer": "members"
+          },
+          {
+            "id": "s1-34",
+            "before": "The difference between attendees and members can be summed up in one word: ",
+            "after": ".",
+            "answer": "Commitment"
+          },
+          {
+            "id": "s1-35",
+            "before": "1. A ",
+            "after": " reason: Christ is committed to the church.",
+            "answer": "Biblical"
+          },
+          {
+            "id": "s1-36",
+            "before": "2. A ",
+            "after": " reason: It is an antidote to our society.",
+            "answer": "Cultural"
+          },
+          {
+            "id": "s1-37",
+            "before": "3. A ",
+            "after": " reason: It defines who can be counted on.",
+            "answer": "Practical"
+          },
+          {
+            "id": "s1-38",
+            "before": "4. A ",
+            "after": " reason: It produces spiritual growth.",
+            "answer": "Personal"
+          },
+          {
+            "id": "s1-39",
+            "before": "What is ",
+            "after": " of Me as a Member?",
+            "answer": "Expected"
+          }
+        ]
+      },
+      {
+        "heading": "Spirit of Life Membership Covenant",
+        "body": "Having received Christ as my Lord and Savior and being in agreement with Spirit of Life statements, values, ideas, and structure presented in Step One of Discover Track, I now feel led by the Holy Spirit to unite with the Spirit of Life family. In doing so, I make the following commitment to God and my fellow church members:\n\n1. I WILL PROTECT THE UNITY OF MY CHURCH -- By acting in love toward other members; By refusing to gossip and resolving conflicts using Matt. 18:15-17; By following the leaders. 'If your brother or sister sins, go and point out their fault, just between the two of you. If they listen to you, you have won them over. But if they will not listen, take one or two others along, so that 'every matter may be established by the testimony of two or three witnesses. If they still refuse to listen, tell it to the church; and if they refuse to listen even to the church, treat them as you would a pagan or a tax collector.' Matthew 18:15-17. 'Let us therefore make every effort to do what leads to peace and to mutual edification.' Romans 14:19. 'May the God who gives endurance and encouragement give you a spirit of unity among yourselves as you follow Christ Jesus,' Romans 15:5. 'Love one another deeply, from the heart.' 1 Peter 1:22. 'Do not let any unwholesome talk come out of your mouths, but only what is helpful for building others up according to their needs, that it may benefit those who listen.' Ephesians 4:29. 'Obey your leaders and do what they say. They keep watch over your souls. They have to tell God what they have done. They should have joy in this and not be sad. If they are sad, it is no help to you.' Hebrews 13:17 NIV.\n\n2. I WILL SHARE THE RESPONSIBILITY OF MY CHURCH -- By praying for its growth; By inviting the unchurched to attend; By warmly welcoming those who visit. 'We always thank God for all of you, mentioning you in our prayers.' 1 Thessalonians 1:2. ''Well, then,' said his master, 'go out into the country lanes and out behind the hedges and urge anyone you find to come, so that the house will be full.' ' Luke 14:23 NLB. 'Accept one another, then, just as Christ accepted you, in order to bring praise to God.' Romans 15:7.\n\n3. I WILL SERVE THE MINISTRY OF MY CHURCH -- By discovering my gifts and talents; By using my God-given gifts to make a difference in the lives of others; By being equipped to serve; By developing a servant's heart. 'It was he who gave some to be apostles, some to be prophets, some to be evangelists, and some to be pastors and teachers, to prepare God's people for works of service, so that the body of Christ may be built up.' Ephesians 4:11-12. 'Each of you should look not only to your own interests, but also to the interests of others. Your attitude should be the same as that of Jesus Christ...made himself nothing, taking the very nature of a servant ....' Philippians 2:3-4, 7. 'Each one should use whatever gift he has received to serve others, faithfully administering God's grace in its various forms.' 1 Peter 4:10.\n\n4. I WILL SUPPORT THE TESTIMONY OF MY CHURCH -- By attending Church and Connect Groups faithfully; By living a growing and godly life; By giving regularly. 'Let us not give up meeting together, as some are in the habit of doing, but let us encourage one another - and all the more as you see the Day approaching.' Hebrews 10:25. 'Whatever happens, conduct yourselves in a manner worthy of the gospel of Christ. Then, whether I come and see you or only hear about you in my absence, I will know that you stand firm in one spirit, contending as one man for the faith of the gospel.' Philippians 1:27. 'On the first day of every week, each one of you should set aside a sum of money in keeping with his income, saving it up, so that when I come no collections will have to be made.' 1 Corinthians 16:2. 'A tithe of everything from the land, whether grain from the soil or fruit from the trees, belongs to the LORD; it is holy to the LORD.' Leviticus 27:30. 'They devoted themselves to the apostles' teaching and to fellowship, to the breaking of bread, and to prayer.' Acts 2:42.\n\nTo read through our full Statement of Faith see Appendix page 72.",
+        "blanks": []
+      },
+      {
+        "heading": "Next Steps",
+        "body": "1. Become a member of Spirit of Life Church. Membership at Spirit of Life is not about adding your name to a roster. It's about connecting with the people and the vision of the church. We would love for you to be a part.\n\n2. Join a Connect Group. Browse our online Connect Groups page at spiritoflifekearney.com. Once you find a few groups that interest you, contact the leaders to learn more and make plans to check them out in person.\n\n3. Complete all four steps of Discover Track: stepONE - Discover Your Church; stepTWO - Discover Your Design; stepTHREE - Discover Your Leadership; stepFOUR - Discover Your Team.",
+        "blanks": []
+      }
+    ]
+  },
+  "stepTwo": {
+    "title": "Discover Your Design",
+    "intro": "Dive into the details of your personality, discover your gifts, and see how your design reveals your purpose in life and your best fit in ministry.",
+    "sections": [
+      {
+        "heading": "Discovering Your Gifts",
+        "body": "\"Now these are the gifts Christ gave to the church: the apostles, the prophets, the evangelists, and the pastors and teachers. Their responsibility is to equip God's people to do His work and build up the church, the body of Christ.\" Ephesians 4:11-12 NLT.\n\n1. My Gifts & Passions -- 'We have different gifts, according to the grace given us. If a man's gift is prophesying, let him use it in proportion to his faith. If it is serving, let him serve; if it is teaching, let him teach; if it is encouraging, let him encourage; if it is contributing to the needs of others, let him give generously; if it is leadership, let him govern diligently; if it is showing mercy, let him do it cheerfully.' Romans 12:6-8.\n\n2. My Life Experience -- 'So here's what I want you to do, God helping you: Take your everyday, ordinary life - your sleeping, eating, going-to-work, and walking-around life - and place it before God as an offering. Embracing what God does for you is the best thing you can do for Him.' Romans 12:1 MSG.\n\n3. My Trials & Trauma -- 'All praise to God, the Father of our Lord Jesus Christ. God is our merciful Father and the source of all comfort. He comforts us in all our troubles so that we can comfort others. When they are troubled, we will be able to give them the same comfort God has given us.' 2 Corinthians 1:3-4 NLT.",
+        "blanks": [
+          {
+            "id": "s2-1",
+            "before": "1. My ",
+            "after": "",
+            "answer": "Gifts & Passions"
+          },
+          {
+            "id": "s2-2",
+            "before": "2. My ",
+            "after": "",
+            "answer": "Life Experience"
+          },
+          {
+            "id": "s2-3",
+            "before": "3. My ",
+            "after": "",
+            "answer": "Trials & Trauma"
+          }
+        ]
+      },
+      {
+        "heading": "Design Reveals Destiny",
+        "body": "\"You made all the delicate, inner parts of my body and knit me together in my mother's womb. Thank You for making me so wonderfully complex! Your workmanship is marvelous - how well I know it.\" Psalm 139:13-14 NLT.\n\n1. Discover my gifts.\n\n2. Develop my gifts.\n\n3. Use my gifts.\n\nMy purpose is to Serve God by Serving Others.",
+        "blanks": [
+          {
+            "id": "s2-4",
+            "before": "1. ",
+            "after": " my gifts.",
+            "answer": "Discover"
+          },
+          {
+            "id": "s2-5",
+            "before": "2. ",
+            "after": " my gifts.",
+            "answer": "Develop"
+          },
+          {
+            "id": "s2-6",
+            "before": "3. ",
+            "after": " my gifts.",
+            "answer": "Use"
+          },
+          {
+            "id": "s2-7",
+            "before": "My purpose is to ",
+            "after": " by",
+            "answer": "Serve God"
+          },
+          {
+            "id": "s2-8",
+            "before": "My purpose is to Serve God by ",
+            "after": ".",
+            "answer": "Serving Others"
+          }
+        ]
+      },
+      {
+        "heading": "How to Take the Personality Assessment",
+        "body": "Step 1: Answer each question under sections 1-4 by circling the number that best describes you. Allow yourself two to three minutes to complete this step before moving on to other steps.\n\nStep 2: Add the total of circled numbers for the five statements under each section. Write each total on the indicated total line for each section.\n\nStep 3: Identify the group with the highest totaled number and the second highest totaled number to discover your dominant personality traits. Box 1 = 'D' personality; Box 2 = 'I' personality; Box 3 = 'S' personality; Box 4 = 'C' personality. Write your predominant personality traits sequence in the top right hand corner (DI, ID, SC, CD, etc.).\n\nStep 4: Read the description of your most predominant personality trait (D, I, S, C) and the description of your two highest personality traits together (DI, ID, SC, CD, etc.).\n\n'I praise You because I am fearfully and wonderfully made; Your works are wonderful, I know that full well.' Psalm 139:14.",
+        "blanks": []
+      },
+      {
+        "heading": "DISC Personality Profiles",
+        "body": "D -- Dominance (Task): We are direct and decisive. We are risk takers and problem solvers. We are more concerned with completing tasks and winning than we are with gaining approval from people. Though the internal drive tends to make us insensitive to those around us, 'D's are not afraid to challenge the status quo and we thrive when it comes to developing new things. We need discipline to excel and respond to direct confrontation. Our greatest fear is to be taken advantage of, and even despite our possible weaknesses -- which include an aversion to routine, a tendency to overstep authority, an argumentative nature, and a habit of taking on too much -- we place a high value on time and use our innovative thinking to accomplish difficult tasks and conquer challenges.\n\nI -- Influence (People): We are inspiring and impressive. Enthusiastic, optimistic, impulsive, and emotional -- we tend to be creative problem solvers and excellent encouragers. We often have a large number of friends, but we can become more concerned with approval and popularity than with getting results. Our greatest fear is rejection, but we thrive when it comes to motivating others. Our positive sense of humor helps us negotiate conflicts. Though we can be inattentive to details and poor listeners, we can be great peacemakers and effective teammates when we control our feelings and minimize our urge to entertain and be the center of attention. We value lots of human touch and connection.\n\nS -- Steadiness: We are steady and more reserved. We do not like change, and thrive in secure, non-threatening environments. We are often friendly and understanding as well as good listeners and loyal workers who are happy doing the same job consistently. With an incredible ability to forgive, reliable and dependable 'S's tend to make the best friends. Our greatest fear, however, is loss of security, and our possible weaknesses naturally include not only resistance to change, but also difficulty adjusting to it. We can also be too sensitive to criticism and unable to establish priorities. In order to avoid being taken advantage of, we need to be stronger and learn how to say 'no.' We also like to avoid the limelight, but when given an opportunity to genuinely help others, we will gladly rise to the occasion. We feel most valued when we have truly helped someone.\n\nC -- Conscientiousness: We are compliant and analytical. Careful and logical lines of thinking drive us forward and accuracy is a top priority. We hold high standards and value systematic approaches to problem solving. Though we thrive when given opportunities to find solutions, we tend to ignore the feelings of others and can often be critical and down-right crabby. Verbalizing feelings is difficult for us, but when we are not bogged down in details and have clear-cut boundaries, we can be big assets to the team by providing calculated 'reality checks'. Our biggest fear is criticism, and our need for perfection is often a weakness, as is our tendency to give in when in the midst of an argument. However, we are thorough in all activities and can bring a conscientious, even-tempered element to the team that will provide solid grounding. We value being correct.",
+        "blanks": []
+      },
+      {
+        "heading": "DISC Combined Profiles (Your Two Highest Traits Together)",
+        "body": "D/I -- We are curious concluders who place emphasis on the bottom line and work hard to reach our goals. We are more determined than we are inspirational, yet our high expectations and standards for ourselves and those around us typically cause us to make quite an impact, motivating others to follow us. We have an array of interests and can become distracted by taking on too many projects. We often need to focus, prioritize, and simply slow down. Because we thrive on activity and forward motion, we like to accomplish tasks through a large number of people. Biblical examples: Joshua (Joshua 1), Noah (Genesis 6-9), Sarah (Genesis 16, 1 Peter 3:6).\n\nD/S -- We are achievers with an ability to persevere. We are more active than passive, but possess a kind of calm sensitivity and steadiness that makes us good leaders. We seem to be people-oriented but can easily be dominant and decisive when it comes to tasks and project planning. We strive to accomplish goals with fierce determination that comes from strong internal drive, but we could benefit from contemplative and conservative thinking as well as spending more time focusing on relationships. Biblical examples: Daniel (Daniel 1-6), Job (Job 1:5, James 5:11), Martha (Luke 10:38-42).\n\nD/C -- We are challengers that can either be determined students or defiant critics. Being in charge is important to us, yet we care little about what others think as long as we get the job done. We have a great deal of foresight and examine every avenue to find the best solution. We prefer to work alone. Though we fear failure and the lack of influence, we are motivated by challenges and can often be excellent administrators. We can benefit from learning to relax and paying more attention to people. Biblical examples: Malachi (Malachi 4), Nathan (2 Samuel 12:1-13), Nahum (Nahum 1-3).\n\nI/D -- We are persuaders who are outgoing and energetic. We enjoy large groups and use our power of influence to attain respect and convince people to follow our lead. Sometimes we can be viewed as fidgety and nervous, but it comes from our need to be a part of challenges that have variety, freedom, and mobility. We could benefit from learning to look before we leap and spending more time being studious and still. We make inspiring leaders and know how to get results from and through people. Biblical examples: John the Baptist (Luke 3), Peter (Matthew 16, 26, Acts 3), Rebekah (Genesis 24).\n\nI/S -- We are influential counselors who love people, and it's no surprise that people love us. We live to please and serve, and tend to be good listeners. Looking good and encouraging others is important to us, as is following through and being obedient. We often lack in the area of organization and can be more concerned with the people involved than we are with the task at hand. However, we can be center stage or behind the scenes with equal effectiveness, and we shine when it comes to influencing and helping others. Biblical examples: Barnabas (Acts 4, 9, 11-15), Elisha (1 Kings 19, 2 Kings 2-3), Nicodemus (John 3, 7, 19).\n\nI/C -- We are inspiring yet cautious assessors who are excellent communicators through the combination of concerned awareness and appreciation of people. We excel in determining ways to improve production. We tend to be impatient and critical, and can also be overly persuasive and too consumed by the desire to win. We like to work inside the box, and we could benefit from trying new things and caring less about what others think. This personality type often possesses a gift for teaching. We are generally dependable when it comes to paying attention to details and getting the job done. Biblical examples: Miriam (Exodus 15-21), Ezra (Ezra 7-8), Shunammite Woman (2 Kings 4:8-37).\n\nS/D -- We are quiet leaders who can be counted on to get the job done. We perform better in small groups and do not enjoy speaking in front of crowds. Though we can be soft and hard-hearted at the same time, we enjoy close relationships with people, being careful not to dominate them. Challenges motivate us, especially ones that allow us to take a systematic approach. We tend to be determined, persevering through time and struggles. We benefit from encouragement and positive relationships. Biblical examples: Martha (Luke 10:38-42), Job (Job 1:5, James 5:11).\n\nS/I -- We are inspirational counselors who exhibit warmth and sensitivity. Tolerant and forgiving, we have many friends because we accept and represent others well. Our social nature and desire to be likable and flexible makes us inclined to be overly tolerant and non-confrontational. We will benefit from being more task-oriented and paying more attention to detail. Kind and considerate, we include others and inspire people to follow us. Words of affirmation go a long way with us, and with the right motivation, we can be excellent team players. Biblical examples: Mary Magdalene (Luke 7:36-47), Barnabas (Acts 4, 9, 11-15), Elisha (1 Kings 19, 2 Kings 2-13).\n\nS/C -- We are diplomatic and steady, as well as detail-oriented. Stable and contemplative, we like to weigh the evidence and discover the facts to come to a logical conclusion. More deliberate, we prefer to take our time, especially when the decision involves others. Possible weaknesses include being highly sensitive and unable to handle criticism and we also need to be aware of the way we treat others. Operating best in precise and cause-worthy projects, we can be a peacemaker. This makes us a loyal team member and friend. Biblical examples: Moses (Exodus 3, 4, 20, 32), John (John 19:26-27), Eliezer (Genesis 24).\n\nC/I -- We are attentive to the details. We tend to impress others by doing things right and stabilizing situations. Not considered aggressive or pushy, we enjoy both large and small crowds. Though we work well with people, we are sometimes too sensitive to what others think about us and our work. We could benefit from being more assertive and self-motivated. Often excellent judges of character, we easily trust those who meet our standards. We are moved by genuine and enthusiastic approval as well as concise and logical explanations. Biblical examples: Miriam (Exodus 15-21, Numbers 12:1-15), Ezra (Ezra 7, 8).\n\nC/S -- We are systematic and stable. We tend to do one thing at a time - and do it right. Reserved and cautious, we would rather work behind the scenes to stay on track. However, we seldom take risks or try new things and naturally dislike sudden changes in our environments. Precisionists to the letter, we painstakingly require accuracy and fear criticism, which we equate to failure. Diligent workers, our motivation comes from serving others. Biblical examples: Esther (Esther 4), Zechariah (Luke 1), Joseph (Matthew 1:1-23).\n\nC/D -- We are cautious and determined designers who are consistently task-oriented and very aware of problems. Sometimes viewed as insensitive, we do care about individual people but have a difficult time showing it. We often feel we are the only ones who can do the job the way it needs to be done, but because of our administrative skills, we are able to bring plans for change and improvements to fruition. We have a tendency to be serious and could benefit from being more optimistic and enthusiastic. Despite our natural drive to achieve, we should concentrate on developing healthy relationships and simply loving people. Biblical examples: Bezalel (Exodus 35:30-36, 8, 37:1-9), Jochebed (Exodus 1:22-2:4), Jethro (Exodus 2:18).",
+        "blanks": []
+      },
+      {
+        "heading": "Making the Most of Your Personality",
+        "body": "\"For we are His workmanship, created in Christ Jesus for good works.\" Ephesians 2:10 NASB. Every personality has strengths and challenges. The following will give you specific areas to focus on to help you work well with others.\n\n'D' personalities are dominant, direct, task-oriented, decisive, organized, outgoing, and outspoken. As you embrace these strengths, also make sure to: Listen attentively to others. Support other team members. Invest in personal relationships. Balance controlling and domineering tendencies. Value the opinions, feelings, and desires of others.\n\n'I' personalities are influential, witty, easygoing, outgoing, and people-oriented. As you embrace these strengths, also make sure to: Be aware of tasks that need to be accomplished. Balance your emotions, words, and actions. Remember to consider details and facts. Slow down your pace for others when necessary. Listen attentively to others instead of only talking. Choose thoughtful decision-making over impulsive decision-making.\n\n'S' personalities are steady, stable, analytical, introverted, and people-oriented. As you embrace these strengths, also make sure to: Take initiative. Practice flexibility. Approach confrontation constructively. Be direct in your interactions when necessary. Realize change can be healthy and be willing to adapt. Consider the overall goals of your family or group, not just specific processes or procedures.\n\n'C' personalities are compliant, competent, task-oriented, goal-oriented, and introverted. As you embrace these strengths, also make sure to: Be decisive when necessary. Cultivate personal relationships. Be open to others' ideas and methods. Balance your focus between facts and people. Focus on doing the right things, not just doing things right. Help others accomplish their goals.",
+        "blanks": []
+      },
+      {
+        "heading": "How to Take the Spiritual Gifts Assessment",
+        "body": "Step 1: Respond to the spiritual gifts statements by writing the number that indicates how each statement describes you: 1 Almost never; 2 Sometimes; 3 Almost always. Allow yourself six minutes to answer all questions before moving on to other steps.\n\nStep 2: Add each line on the scoring page, left to right, and place the totaled number in the total column. Each gift's total is the sum of its three statements (statements 1, 25 and 49 for Administration; 2, 26 and 50 for Apostleship; and so on through the A-X cycle -- see the scoring note).\n\nStep 3: Identify your three highest totaled numbers with the corresponding letter and the spiritual gift it represents (listed on the pages following the assessment).\n\nStep 4: Read about your gifts.\n\nTake Step Four of Discover Track and connect with a team that compliments your personality, highest rated spiritual gifts, and availability to serve.",
+        "blanks": []
+      },
+      {
+        "heading": "Using Your Spiritual Gifts",
+        "body": "Congratulations on discovering your spiritual gifts! God uniquely created you and gave you these gifts for a reason. Now that you've identified how He has gifted you, your next step is to learn how you can use those gifts for the purpose He has for you.\n\nOn the following pages, you can learn about your spiritual gifts and find out more about the areas available to serve at Spirit of Life in which you can best use your gifts.\n\n'Very truly I tell you, whoever believes in me will do the works I have been doing, and they will do even greater things than these, because I am going to the Father.' John 14:12.",
+        "blanks": []
+      },
+      {
+        "heading": "Discovering Your Passions",
+        "body": "1. What are 3 things you have done in your life that you are the most proud of?\n\n2. If you had unlimited resources and it was impossible to fail... What would you do? Where would you go? Who would you help? What would you give? Where would you live?",
+        "blanks": []
+      },
+      {
+        "heading": "Next Steps",
+        "body": "1. Attend stepTHREE of Discover Track.\n\n2. Pray and ask God to strengthen the gifts and passions inside of you.",
+        "blanks": []
+      }
+    ],
+    "disc": {
+      "instructions": "Step 1: Answer each question under sections 1-4 by circling the number that best describes you (1 Never, 2 Rarely, 3 Sometimes, 4 Often, 5 Always). Allow yourself two to three minutes to complete this step before moving on to other steps. Step 2: Add the total of circled numbers for the five statements under each section. Write each total on the indicated total line for each section. Step 3: Identify the group with the highest totaled number and the second highest totaled number to discover your dominant personality traits. Box 1 = 'D' personality; Box 2 = 'I' personality; Box 3 = 'S' personality; Box 4 = 'C' personality. Write your predominant personality traits sequence in the top right hand corner (DI, ID, SC, CD, etc.). Step 4: Read the description of your most predominant personality trait (D, I, S, C) and the description of your two highest personality traits together (DI, ID, SC, CD, etc.). 'I praise You because I am fearfully and wonderfully made; Your works are wonderful, I know that full well.' Psalm 139:14.",
+      "questions": [
+        {
+          "id": "disc-1",
+          "text": "I am assertive, demanding, and decisive.",
+          "trait": "D",
+          "box": "Box 1",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-2",
+          "text": "I enjoy doing multiple tasks at once.",
+          "trait": "D",
+          "box": "Box 1",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-3",
+          "text": "I thrive in a challenge-based environment.",
+          "trait": "D",
+          "box": "Box 1",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-4",
+          "text": "I think about tasks more than others or myself.",
+          "trait": "D",
+          "box": "Box 1",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-5",
+          "text": "I am motivated by accomplishment and authority.",
+          "trait": "D",
+          "box": "Box 1",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-6",
+          "text": "I enjoy influencing and inspiring other people.",
+          "trait": "I",
+          "box": "Box 2",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-7",
+          "text": "I am optimistic about others.",
+          "trait": "I",
+          "box": "Box 2",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-8",
+          "text": "I tend to be the life of the party.",
+          "trait": "I",
+          "box": "Box 2",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-9",
+          "text": "I think about motivating people.",
+          "trait": "I",
+          "box": "Box 2",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-10",
+          "text": "I am motivated by recognition and approval.",
+          "trait": "I",
+          "box": "Box 2",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-11",
+          "text": "I thrive in consistent environments.",
+          "trait": "S",
+          "box": "Box 3",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-12",
+          "text": "I prefer specifics over generalizations.",
+          "trait": "S",
+          "box": "Box 3",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-13",
+          "text": "I enjoy small groups of people.",
+          "trait": "S",
+          "box": "Box 3",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-14",
+          "text": "I prefer being a member of a team.",
+          "trait": "S",
+          "box": "Box 3",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-15",
+          "text": "I am motivated by stability and support.",
+          "trait": "S",
+          "box": "Box 3",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-16",
+          "text": "I typically do not take big risks.",
+          "trait": "C",
+          "box": "Box 4",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-17",
+          "text": "I love tasks, order, and details.",
+          "trait": "C",
+          "box": "Box 4",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-18",
+          "text": "I am right most of the time.",
+          "trait": "C",
+          "box": "Box 4",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-19",
+          "text": "I comply with clearly defined rules.",
+          "trait": "C",
+          "box": "Box 4",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        },
+        {
+          "id": "disc-20",
+          "text": "I am motivated by quality and correctness.",
+          "trait": "C",
+          "box": "Box 4",
+          "scale": [
+            "Never (1)",
+            "Rarely (2)",
+            "Sometimes (3)",
+            "Often (4)",
+            "Always (5)"
+          ]
+        }
+      ],
+      "profiles": {
+        "D": {
+          "name": "Dominance",
+          "description": "We are direct and decisive. We are risk takers and problem solvers. We are more concerned with completing tasks and winning than we are with gaining approval from people. Though the internal drive tends to make us insensitive to those around us, 'D's are not afraid to challenge the status quo and we thrive when it comes to developing new things. We need discipline to excel and respond to direct confrontation. Our greatest fear is to be taken advantage of, and even despite our possible weaknesses -- which include an aversion to routine, a tendency to overstep authority, an argumentative nature, and a habit of taking on too much -- we place a high value on time and use our innovative thinking to accomplish difficult tasks and conquer challenges."
+        },
+        "I": {
+          "name": "Influence",
+          "description": "We are inspiring and impressive. Enthusiastic, optimistic, impulsive, and emotional -- we tend to be creative problem solvers and excellent encouragers. We often have a large number of friends, but we can become more concerned with approval and popularity than with getting results. Our greatest fear is rejection, but we thrive when it comes to motivating others. Our positive sense of humor helps us negotiate conflicts. Though we can be inattentive to details and poor listeners, we can be great peacemakers and effective teammates when we control our feelings and minimize our urge to entertain and be the center of attention. We value lots of human touch and connection."
+        },
+        "S": {
+          "name": "Steadiness",
+          "description": "We are steady and more reserved. We do not like change, and thrive in secure, non-threatening environments. We are often friendly and understanding as well as good listeners and loyal workers who are happy doing the same job consistently. With an incredible ability to forgive, reliable and dependable 'S's tend to make the best friends. Our greatest fear, however, is loss of security, and our possible weaknesses naturally include not only resistance to change, but also difficulty adjusting to it. We can also be too sensitive to criticism and unable to establish priorities. In order to avoid being taken advantage of, we need to be stronger and learn how to say 'no.' We also like to avoid the limelight, but when given an opportunity to genuinely help others, we will gladly rise to the occasion. We feel most valued when we have truly helped someone."
+        },
+        "C": {
+          "name": "Conscientiousness",
+          "description": "We are compliant and analytical. Careful and logical lines of thinking drive us forward and accuracy is a top priority. We hold high standards and value systematic approaches to problem solving. Though we thrive when given opportunities to find solutions, we tend to ignore the feelings of others and can often be critical and down-right crabby. Verbalizing feelings is difficult for us, but when we are not bogged down in details and have clear-cut boundaries, we can be big assets to the team by providing calculated 'reality checks'. Our biggest fear is criticism, and our need for perfection is often a weakness, as is our tendency to give in when in the midst of an argument. However, we are thorough in all activities and can bring a conscientious, even-tempered element to the team that will provide solid grounding. We value being correct."
+        }
+      }
+    },
+    "spiritualGifts": {
+      "instructions": "Step 1: Respond to the spiritual gifts statements by writing the number that indicates how each statement describes you: 1 Almost never; 2 Sometimes; 3 Almost always. Allow yourself six minutes to answer all questions before moving on to other steps. Step 2: Add each line on the scoring page, left to right, and place the totaled number in the total column. Each gift's total is the sum of its three statements: the statements for each gift are 24 apart (e.g. Administration = statements 1, 25 and 49; Apostleship = 2, 26 and 50; and so on through Wisdom = 24, 48 and 72). Each total ranges from 3 to 9. Step 3: Identify your three highest totaled numbers with the corresponding letter and the spiritual gift it represents. Step 4: Read about your gifts. Take Step Four of Discover Track and connect with a team that compliments your personality, highest rated spiritual gifts, and availability to serve.",
+      "questions": [
+        {
+          "id": "gift-1",
+          "text": "I like organizing services and events",
+          "gift": "Administration"
+        },
+        {
+          "id": "gift-2",
+          "text": "I am interested in starting new churches",
+          "gift": "Apostleship"
+        },
+        {
+          "id": "gift-3",
+          "text": "I enjoy working with my hands",
+          "gift": "Craftsmanship"
+        },
+        {
+          "id": "gift-4",
+          "text": "I can tell when someone is insincere",
+          "gift": "Discernment"
+        },
+        {
+          "id": "gift-5",
+          "text": "I pray daily for people who don't know Jesus",
+          "gift": "Evangelism"
+        },
+        {
+          "id": "gift-6",
+          "text": "Encouraging others is a high priority in my life",
+          "gift": "Exhortation"
+        },
+        {
+          "id": "gift-7",
+          "text": "I trust God to provide for my daily needs",
+          "gift": "Faith"
+        },
+        {
+          "id": "gift-8",
+          "text": "I am passionate about financially investing in the Kingdom of God",
+          "gift": "Giving"
+        },
+        {
+          "id": "gift-9",
+          "text": "I look for opportunities to pray for the sick",
+          "gift": "Healing"
+        },
+        {
+          "id": "gift-10",
+          "text": "I enjoy doing little things that others typically do not enjoy",
+          "gift": "Helps"
+        },
+        {
+          "id": "gift-11",
+          "text": "I often have people over to my house",
+          "gift": "Hospitality"
+        },
+        {
+          "id": "gift-12",
+          "text": "I enjoy spending hours in prayer for other people",
+          "gift": "Intercession"
+        },
+        {
+          "id": "gift-13",
+          "text": "Education is very important to me",
+          "gift": "Knowledge"
+        },
+        {
+          "id": "gift-14",
+          "text": "I tend to motivate others to get involved",
+          "gift": "Leadership"
+        },
+        {
+          "id": "gift-15",
+          "text": "I hurt when I see others hurting",
+          "gift": "Mercy"
+        },
+        {
+          "id": "gift-16",
+          "text": "I believe God will use me to enact His miracles",
+          "gift": "Miracles"
+        },
+        {
+          "id": "gift-17",
+          "text": "I enjoy sharing the Gospel with other people groups and nationalities",
+          "gift": "Missionary"
+        },
+        {
+          "id": "gift-18",
+          "text": "I've devoted considerable time to mastering my voice and/or musical instrument",
+          "gift": "Music/Worship"
+        },
+        {
+          "id": "gift-19",
+          "text": "Caring for the hurting is one of my highest priorities",
+          "gift": "Pastor/Shepherd"
+        },
+        {
+          "id": "gift-20",
+          "text": "I get frustrated when people knowingly sin",
+          "gift": "Prophecy"
+        },
+        {
+          "id": "gift-21",
+          "text": "I enjoy serving behind the scenes",
+          "gift": "Service"
+        },
+        {
+          "id": "gift-22",
+          "text": "I like creating outlines of the Bible",
+          "gift": "Teaching"
+        },
+        {
+          "id": "gift-23",
+          "text": "God has used me to interpret what someone speaking in tongues is saying",
+          "gift": "Tongues (and Interpretation)"
+        },
+        {
+          "id": "gift-24",
+          "text": "I enjoy the book of Proverbs more than any other book in the Bible",
+          "gift": "Wisdom"
+        },
+        {
+          "id": "gift-25",
+          "text": "I am passionate about managing details",
+          "gift": "Administration"
+        },
+        {
+          "id": "gift-26",
+          "text": "I like to help start new ministry projects",
+          "gift": "Apostleship"
+        },
+        {
+          "id": "gift-27",
+          "text": "I consider myself a craftsman or craftswoman",
+          "gift": "Craftsmanship"
+        },
+        {
+          "id": "gift-28",
+          "text": "I sense when situations are spiritually unhealthy",
+          "gift": "Discernment"
+        },
+        {
+          "id": "gift-29",
+          "text": "I am greatly motivated by seeing people who don't know God be saved",
+          "gift": "Evangelism"
+        },
+        {
+          "id": "gift-30",
+          "text": "I come across as loving and caring",
+          "gift": "Exhortation"
+        },
+        {
+          "id": "gift-31",
+          "text": "Asking God for a list of seemingly impossible things is exciting to me",
+          "gift": "Faith"
+        },
+        {
+          "id": "gift-32",
+          "text": "I find ways to give offerings above my tithe",
+          "gift": "Giving"
+        },
+        {
+          "id": "gift-33",
+          "text": "I believe miraculous healing is possible and still happens",
+          "gift": "Healing"
+        },
+        {
+          "id": "gift-34",
+          "text": "Helping others is one of my greatest motivations",
+          "gift": "Helps"
+        },
+        {
+          "id": "gift-35",
+          "text": "Creating a warm and welcoming environment is important to me",
+          "gift": "Hospitality"
+        },
+        {
+          "id": "gift-36",
+          "text": "I am burdened to pray for situations affecting the world",
+          "gift": "Intercession"
+        },
+        {
+          "id": "gift-37",
+          "text": "People come to me to learn more about God and the Bible",
+          "gift": "Knowledge"
+        },
+        {
+          "id": "gift-38",
+          "text": "I prefer to take the lead whenever possible",
+          "gift": "Leadership"
+        },
+        {
+          "id": "gift-39",
+          "text": "I'm very sensitive to sad stories",
+          "gift": "Mercy"
+        },
+        {
+          "id": "gift-40",
+          "text": "Miracles often happen when I'm nearby",
+          "gift": "Miracles"
+        },
+        {
+          "id": "gift-41",
+          "text": "The idea of living in another country to benefit the Gospel is exciting to me",
+          "gift": "Missionary"
+        },
+        {
+          "id": "gift-42",
+          "text": "I desire to serve the church through worship",
+          "gift": "Music/Worship"
+        },
+        {
+          "id": "gift-43",
+          "text": "I enjoy connecting, caring for, and coaching others",
+          "gift": "Pastor/Shepherd"
+        },
+        {
+          "id": "gift-44",
+          "text": "Confronting someone about a sin in their life is important to me",
+          "gift": "Prophecy"
+        },
+        {
+          "id": "gift-45",
+          "text": "It bothers me when people sit around and do nothing",
+          "gift": "Service"
+        },
+        {
+          "id": "gift-46",
+          "text": "I share Biblical truth with others to help them grow",
+          "gift": "Teaching"
+        },
+        {
+          "id": "gift-47",
+          "text": "I pray in tongues daily",
+          "gift": "Tongues (and Interpretation)"
+        },
+        {
+          "id": "gift-48",
+          "text": "When I study Scripture, I receive unique insights from God",
+          "gift": "Wisdom"
+        },
+        {
+          "id": "gift-49",
+          "text": "Creating a task list is easy and enjoyable for me",
+          "gift": "Administration"
+        },
+        {
+          "id": "gift-50",
+          "text": "I am attracted to ministries that start at new churches",
+          "gift": "Apostleship"
+        },
+        {
+          "id": "gift-51",
+          "text": "Building something with my hands is very satisfying to me",
+          "gift": "Craftsmanship"
+        },
+        {
+          "id": "gift-52",
+          "text": "I can pinpoint issues or problems quickly",
+          "gift": "Discernment"
+        },
+        {
+          "id": "gift-53",
+          "text": "Sharing the Gospel with someone I do not know is exciting and natural for me",
+          "gift": "Evangelism"
+        },
+        {
+          "id": "gift-54",
+          "text": "I look for ways to encourage other people",
+          "gift": "Exhortation"
+        },
+        {
+          "id": "gift-55",
+          "text": "I trust that God has my back in every situation",
+          "gift": "Faith"
+        },
+        {
+          "id": "gift-56",
+          "text": "I want to make more money so that I can give more",
+          "gift": "Giving"
+        },
+        {
+          "id": "gift-57",
+          "text": "God has used me to bring healing to those who are sick",
+          "gift": "Healing"
+        },
+        {
+          "id": "gift-58",
+          "text": "Being a part of the process is fulfilling to me",
+          "gift": "Helps"
+        },
+        {
+          "id": "gift-59",
+          "text": "I tend to make total strangers feel at home",
+          "gift": "Hospitality"
+        },
+        {
+          "id": "gift-60",
+          "text": "People often ask me to pray for them",
+          "gift": "Intercession"
+        },
+        {
+          "id": "gift-61",
+          "text": "I enjoy knowing Biblical details and helping others understand them, too",
+          "gift": "Knowledge"
+        },
+        {
+          "id": "gift-62",
+          "text": "I delegate responsibilities to accomplish tasks",
+          "gift": "Leadership"
+        },
+        {
+          "id": "gift-63",
+          "text": "I am motivated to help people in need",
+          "gift": "Mercy"
+        },
+        {
+          "id": "gift-64",
+          "text": "I have a constant hunger to see God's miraculous power",
+          "gift": "Miracles"
+        },
+        {
+          "id": "gift-65",
+          "text": "I focus a lot on reaching the world for Christ",
+          "gift": "Missionary"
+        },
+        {
+          "id": "gift-66",
+          "text": "I gain my deepest satisfaction through leading others in vocal or instrumental worship",
+          "gift": "Music/Worship"
+        },
+        {
+          "id": "gift-67",
+          "text": "I enjoy helping people who are going through a difficult time",
+          "gift": "Pastor/Shepherd"
+        },
+        {
+          "id": "gift-68",
+          "text": "I enjoy hearing passionate and clear preaching of God's Word",
+          "gift": "Prophecy"
+        },
+        {
+          "id": "gift-69",
+          "text": "I like to do small things that others overlook",
+          "gift": "Service"
+        },
+        {
+          "id": "gift-70",
+          "text": "I prefer to teach and study the Bible topically rather than verse by verse",
+          "gift": "Teaching"
+        },
+        {
+          "id": "gift-71",
+          "text": "Praying in tongues is encouraging and important to me",
+          "gift": "Tongues (and Interpretation)"
+        },
+        {
+          "id": "gift-72",
+          "text": "When faced with difficulty, I tend to make wise decisions",
+          "gift": "Wisdom"
+        }
+      ],
+      "gifts": [
+        {
+          "name": "Administration",
+          "description": "The gift of administration is the divine strength or ability to organize multiple tasks and groups of people to accomplish these tasks. Luke 14:28-30; Acts 6:1-7; 1 Corinthians 12:28. Best fit at Spirit of Life: Administration Team, Sunday Morning Support Team, Events Team."
+        },
+        {
+          "name": "Apostleship",
+          "description": "The gift of apostleship is the divine strength or ability to pioneer new churches and ministries through planting, overseeing, and training. Acts 15:22-35; 1 Corinthians 12:28; 2 Corinthians 12:12; Galatians 2:7-10; Ephesians 4:11-14. Best fit at Spirit of Life: Outreach/Missions Team, Discover Track Facilitator."
+        },
+        {
+          "name": "Craftsmanship",
+          "description": "The gift of craftsmanship is the divine strength or ability to plan, build, and work with your hands in construction environments to accomplish multiple ministry applications. Exodus 30:22, 31:3-11; 2 Chronicles 34:9-13; Acts 18:2-3. Best fit at Spirit of Life: Sunday Morning Support Team, Shut Down Team, Grounds Support Team, Building Support Team."
+        },
+        {
+          "name": "Discernment",
+          "description": "The gift of discernment (or Distinguishing between Spirits) is the divine strength or ability to spiritually identify falsehood and to distinguish between right and wrong motives and situations. This is also the ability to understand what spirit is influencing a situation. Matthew 16:21-23; Acts 5:1-11, 16:16-18; 1 Corinthians 12:10; 1 John 4:1-6. Best fit at Spirit of Life: All Teams."
+        },
+        {
+          "name": "Evangelism",
+          "description": "The gift of evangelism is the divine strength or ability to help non-Christians take the necessary steps to becoming Christ followers. Acts 8:5-6, 8:26-40, 14:21, 21:8; Ephesians 4:11-14. Best fit at Spirit of Life: Outreach/Missions, Host Team, Discover Track Team, Spirit of Life Kids Team, Spirit of Life Youth Team, Connect Group Leaders/Hosts, Caring Team, CarePortal."
+        },
+        {
+          "name": "Exhortation",
+          "description": "The gift of exhortation is the divine strength or ability to encourage others through the written or spoken word and Biblical truth. Acts 14:22; Romans 12:8; 1 Timothy 4:13; Hebrews 10:24-25. Best fit at Spirit of Life: Host Team, Outreach/Missions Team, First Responders Team, Discover Track Team, Spirit of Life Kids Team, Spirit of Life Youth Team, Worship Team, Connect Group Leaders/Hosts Team, Head Usher Team, Sunday Morning Usher Team, Caring Team, CarePortal."
+        },
+        {
+          "name": "Faith",
+          "description": "The gift of faith is the divine strength or ability to believe in God for unseen supernatural results in every arena of life. Acts 11:22-24; Romans 4:18-21; 1 Corinthians 12:9; Hebrews 11. Best fit at Spirit of Life: All Teams."
+        },
+        {
+          "name": "Giving",
+          "description": "The gift of giving is the divine strength or ability to produce wealth and to give by tithes and offerings for the purpose of advancing the Kingdom of God on earth. Mark 12:41-44; Romans 12:8; 2 Corinthians 8:1-7, 9:2-7. Best fit at Spirit of Life: This gift can enhance any team you are part of."
+        },
+        {
+          "name": "Healing",
+          "description": "The gift of healing is the divine strength or ability to act as an intermediary in faith, prayer, and by the laying-on of hands for the healing of physical and mental illnesses. Acts 3:1-10, 9:32-35, 28:7-10; 1 Corinthians 12:9, 28. Best fit at Spirit of Life: First Responders Team, Prayer Team."
+        },
+        {
+          "name": "Helps",
+          "description": "The gift of helps is the divine strength or ability to work in a supportive role for the accomplishment of tasks in Christian ministry. Mark 15:40-41; Acts 9:36; Romans 16:1-2; 1 Corinthians 12:28. Best fit at Spirit of Life: Administration Team, Host Team, Sunday Morning Support Team, Outreach/Missions Team, Events Team, First Responders Team, Parking Team, Shut Down Team, Head Usher Team, Sunday Morning Usher Team, Caring Team, Grounds Support Team, Building Support Team, CarePortal."
+        },
+        {
+          "name": "Hospitality",
+          "description": "The gift of hospitality is the divine strength or ability to create warm, welcoming environments for others in places such as your home, office, or church. Acts 16:14-15; Romans 12:13, 16:23; Hebrews 13:1-2; 1 Peter 4:9. Best fit at Spirit of Life: Host Team, Events Team, Discover Track Team, Spirit of Life Kids Team, Spirit of Life Youth Team, Parking Team, Connect Groups Leaders/Hosts Team, Head Usher Team, Sunday Morning Usher Team."
+        },
+        {
+          "name": "Intercession",
+          "description": "The gift of intercession is the divine strength or ability to stand in the gap in prayer for someone, something, or someplace believing for profound results. Hebrews 7:25; Colossians 1:9-12, 4:12-13; James 5:14-16. Best fit at Spirit of Life: Prayer Team."
+        },
+        {
+          "name": "Knowledge",
+          "description": "The gift of knowledge is the divine strength or ability to understand and to bring clarity to situations and circumstances often accompanied by a word from God. Acts 5:1-11; 1 Corinthians 12:8; Colossians 2:2-3. Best fit at Spirit of Life: First Responders Team, Prayer Team, Head Usher Team, Connect Group Leaders/Hosts Team."
+        },
+        {
+          "name": "Leadership",
+          "description": "The gift of leadership is the divine strength or ability to influence people at their level while directing and focusing them on the big picture, vision, or idea. Romans 12:8; 1 Timothy 3:1-13, 5:17; Hebrews 13:17. Best fit at Spirit of Life: All Teams, INSTE."
+        },
+        {
+          "name": "Mercy",
+          "description": "The gift of mercy is the divine strength or ability to feel empathy and to care for those who are hurting in any way. Matthew 9:35-36; Mark 9:41; Romans 12:8; 1 Thessalonians 5:14. Best fit at Spirit of Life: First Responders Team, Outreach/Missions Team, Caring Team, CarePortal."
+        },
+        {
+          "name": "Miracles",
+          "description": "The gift of miracles is the divine strength or ability to alter the natural outcomes of life in a supernatural way through prayer, faith, and divine direction. Acts 9:36-42, 19:11-12, 20:7-12; Romans 15:18-19; 1 Corinthians 12:10, 28. Best fit at Spirit of Life: First Responders Team, Prayer Team."
+        },
+        {
+          "name": "Missionary",
+          "description": "The missionary gift is the divine strength or ability to reach others outside of your culture and nationality, while in most cases living in that culture or nation. Acts 8:4, 13:2-3, 22:21; Romans 10:15. Best fit at Spirit of Life: Outreach/Missions Team."
+        },
+        {
+          "name": "Music/Worship",
+          "description": "The gift of music/worship is the divine strength or ability to sing, dance, or play an instrument primarily for the purpose of helping others worship God. Deuteronomy 31:22; 1 Samuel 16:16; 1 Chronicles 16:41-42; 2 Chronicles 5:12-13, 34:12; Psalm 150. Best fit at Spirit of Life: Spirit of Life Kids Team, Spirit of Life Youth Team, Worship Team, Sound and Media Team."
+        },
+        {
+          "name": "Pastor/Shepherd",
+          "description": "The gift of pastor/shepherd is the divine strength or ability to care for the personal needs of others by nurturing and mending life issues. John 10:1-18; Ephesians 4:11-14; 1 Timothy 3:1-7; 1 Peter 5:1-3. Best fit at Spirit of Life: Outreach/Missions Team, Discover Track Host/Facilitator, Spirit of Life Kids Team, Spirit of Life Youth Team, Connect Group Leaders Team, Head Usher Team, INSTE."
+        },
+        {
+          "name": "Prophecy",
+          "description": "The gift of prophecy is the divine strength or ability to boldly speak and bring clarity to scriptural and doctrinal truth, in some cases foretelling God's plan. Acts 2:37-40, 7:51-53, 26:24-29; 1 Corinthians 14:1-4; 1 Thessalonians 1:5. Best fit at Spirit of Life: Prayer Team, Connect Group Leaders Team."
+        },
+        {
+          "name": "Service",
+          "description": "The gift of serving is the divine strength or ability to do small or great tasks in working for the overall good of the body of Christ. Acts 6:1-7; Romans 12:7; Galatians 6:10; 1 Timothy 1:16-18; Titus 3:14. Best fit at Spirit of Life: Administration Team, Host Team, Sunday Morning Support Team, Outreach/Missions Team, Events Team, Shut Down Team, Head Usher Team, Sunday Morning Usher Team, Grounds Support Team, Building Support Team."
+        },
+        {
+          "name": "Teaching",
+          "description": "The gift of teaching is the divine strength or ability to study and learn from the Scriptures primarily to bring understanding and growth to other Christians. Acts 18:24-28, 20:20-21; 1 Corinthians 12:28; Ephesians 4:11-14. Best fit at Spirit of Life: Connect Group Leaders, INSTE, Spirit of Life Kids Team, Spirit of Life Youth Team."
+        },
+        {
+          "name": "Tongues (and Interpretation)",
+          "description": "The gift of tongues is the divine strength or ability to pray in a heavenly language to encourage your spirit and to commune with God. The gift of tongues is often accompanied by interpretation and should be used appropriately. Acts 2:1-13; 1 Corinthians 12:10, 14:1-14. Best fit at Spirit of Life: Prayer Team."
+        },
+        {
+          "name": "Wisdom",
+          "description": "The gift of wisdom is the divine strength or ability to apply the truths of Scripture in a practical way, producing a fruitful outcome and the character of Jesus Christ. Acts 6:3,10; 1 Corinthians 2:6-13, 12:8. Best fit at Spirit of Life: All Teams."
+        }
+      ],
+      "purposeStatement": "My purpose is to Serve God by Serving Others."
+    }
+  },
+  "stepThree": {
+    "title": "Discover Your Leadership",
+    "intro": "Find out what it means to be a leader at Spirit of Life and learn how you can strengthen your character and gifting to fulfill your leadership potential.",
+    "sections": [
+      {
+        "heading": "Discovering Your Leadership",
+        "body": "\"God has given each of you a gift from His great variety of spiritual gifts. Use them well to serve one another.\" 1 Peter 4:10 NLT.\n\nLeadership is influence. Nothing more. Nothing less. It is about influencing others in a worthwhile cause. It is not dependent on titles or positions. It is dependent on people discovering their gifts and passions and then using them to make a difference in the lives of others.\n\nWhat stands in the way?\n\n'But Moses said to God, 'Who am I, that I should go to Pharaoh and bring the Israelites out of Egypt?' And God said, 'I will be with you. And this will be the sign to you that it is I who have sent you: When you have brought the people out of Egypt, you will worship God on this mountain.' ' Exodus 3:11-12.\n\n1. 'Who am I?' Insecurity\n\n2. 'What if they?' Fear\n\n3. 'I have never.' Inadequacy\n\n4. 'Use someone else.' Reluctance\n\n'But you are a chosen generation, a royal priesthood, a holy nation, His own special people, that you may proclaim the praises of Him who called you out of darkness into His marvelous light.' 1 Peter 2:9 NKJV.",
+        "blanks": [
+          {
+            "id": "s3-1",
+            "before": "1. \"Who am I?\" ",
+            "after": "",
+            "answer": "Insecurity"
+          },
+          {
+            "id": "s3-2",
+            "before": "2. \"What if they?\" ",
+            "after": "",
+            "answer": "Fear"
+          },
+          {
+            "id": "s3-3",
+            "before": "3. \"I have never.\" ",
+            "after": "",
+            "answer": "Inadequacy"
+          },
+          {
+            "id": "s3-4",
+            "before": "4. \"Use someone else.\" ",
+            "after": "",
+            "answer": "Reluctance"
+          }
+        ]
+      },
+      {
+        "heading": "Leader Declaration",
+        "body": "Read the Leader Declaration below, then sign it as your commitment. The full text is in the leaderDeclaration field of this step.",
+        "blanks": []
+      },
+      {
+        "heading": "Next Steps",
+        "body": "Attend stepFOUR of Discover Track.\n\nAfter completing Steps One, Two, and Three of Discover Track, become a part of the Dream Team by filling out a Dream Team application. Start making a difference in the lives of others at Spirit of Life!",
+        "blanks": []
+      }
+    ],
+    "leaderDeclaration": "Because God has called me to serve my generation, I will value worship over wealth, \"we\" over \"me,\" character over comfort, service over status, and God's purposes over possessions, positions, popularity, and pleasure. To my Lord and Savior Jesus Christ, I say: However, whenever, wherever, and whatever You ask me to do, my answer in advance is yes! Wherever You lead and whatever the cost, I'm ready anytime, anywhere. I want to be used by You in such a way that on that final day, I'll hear You say, \"Well done, good and faithful servant. Come on in, and let the eternal party begin!\""
+  },
+  "stepFour": {
+    "title": "Discover Your Team",
+    "intro": "Connect to the opportunities available at Spirit of Life to live out your purpose and serve others by using your God-given gifts.",
+    "sections": [
+      {
+        "heading": "Values of the Dream Team",
+        "body": "\"It pleased Darius to appoint 120 satraps to rule throughout the kingdom, with three administrators over them, one of whom was Daniel. The satraps were made accountable to them so that the king might not suffer loss. Now Daniel so distinguished himself among the administrators and the satraps by his exceptional qualities that the king planned to set him over the whole kingdom.\" Daniel 6:1-3. We see the word 'qualities' in this verse as synonymous with 'Core Values'.\n\nWe are a people who...\n\n1. Value Presence -- 'The Lord replied, \"My Presence will go with you, and I will give you rest.\" Then Moses said to him, \"If your Presence does not go with us, do not send us up from here. How will anyone know that you are pleased with me and with your people unless you go with us? What else will distinguish me and your people from all the other people on the face of the earth?\"' Exodus 33:14-16. 'The Cloud & The Fire': Hosting a place for people to have an encounter with their Creator; Walking in the power of & being led by the Holy Spirit; Believing for the impossible, on earth as it is in Heaven. 'When they saw the courage of Peter and John and realized that they were unschooled, ordinary men, they were astonished and they took note that these men had been with Jesus.' Acts 4:13.\n\n2. Display Honor -- 'Be devoted to one another in love. Honor one another above yourselves.' Romans 12:10. 'Honor all people. Love the brotherhood. Fear God. Honor the king.' 1 Peter 2:17. 'A Crown for Another': Treating others like royalty; Value others above ourselves; Actively recognizing & calling out God's design in those around us; Look for the gold in others.\n\n3. Seek Freedom -- 'So if the Son sets you free, you will be free indeed.' John 8:36. 'It is for freedom that Christ has set us free. Stand firm, then, and do not let yourselves be burdened again by a yoke of slavery.' Galatians 5:1. 'The one who does what is sinful is of the devil, because the devil has been sinning from the beginning. The reason the Son of God appeared was to destroy the devil's work.' 1 John 3:8. 'Chains being Broken': Committed to our own freedom & helping those around us find freedom; Recognizing the need for continual freedom; Finding freedom from sin & strongholds; Pursuing emotional healing.\n\n4. Pursue Growth -- 'I am the vine; you are the branches. If you remain in me and I in you, you will bear much fruit; apart from me you can do nothing.' John 15:5. 'Blessed is the one who does not walk in step with the wicked or stand in the way that sinners take or sit in the company of mockers, but whose delight is in the law of the Lord, and who meditates on his law day and night. That person is like a tree planted by streams of water, which yields its fruit in season and whose leaf does not wither - whatever they do prospers.' Psalm 1:1-3. 'A Tree in the Stream': Creating an environment for growth & facilitating it in others; Growing in knowledge, faith, & relationship with the Lord; Truly growing by abiding in the Lord; Deeply rooted in the Word & in Christ's Body. 'From him the whole body, joined and held together by every supporting ligament, grows and builds itself up in love, as each part does its work.' Ephesians 4:16.\n\n5. Choose Servanthood -- 'Jesus called them together and said, 'You know that those who are regarded as rulers of the Gentiles lord it over them, and their high officials exercise authority over them. Not so with you. Instead, whoever wants to become great among you must be your servant, and whoever wants to be first must be slave of all. For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.'' Mark 10:42-45. 'A Bowl & a Towel': Serving in humility towards others; Devoted; Faithful; Active in ministering to those around us; Serving with excellence; not perfection. 'People were overwhelmed with amazement. 'He has done everything well,' they said.' Mark 7:37.",
+        "blanks": [
+          {
+            "id": "s4-1",
+            "before": "1. Value ",
+            "after": "",
+            "answer": "Presence"
+          },
+          {
+            "id": "s4-2",
+            "before": "2. Display ",
+            "after": "",
+            "answer": "Honor"
+          },
+          {
+            "id": "s4-3",
+            "before": "3. Seek ",
+            "after": "",
+            "answer": "Freedom"
+          },
+          {
+            "id": "s4-4",
+            "before": "4. Pursue ",
+            "after": "",
+            "answer": "Growth"
+          },
+          {
+            "id": "s4-5",
+            "before": "5. Choose ",
+            "after": "",
+            "answer": "Servanthood"
+          }
+        ]
+      },
+      {
+        "heading": "Make a Difference",
+        "body": "1. I want to make a difference. '(God) saved us and then called us to this holy work. We had nothing to do with it. It was all His idea, a gift prepared for us in Jesus long before we knew anything about it.' 2 Timothy 1:9 MSG.\n\n2. Doing something that makes a difference. 'Anyone who builds on that foundation may use a variety of materials - gold, silver, jewels, wood, hay, or straw. But on the judgement day, fire will reveal what kind of work each builder has done. The fire will show if a person's work has any value. If the work survives, that builder will receive a reward. But if the work is burned up, the builder will suffer great loss. The builder will be saved, but like someone barely escaping through a wall of flames.' 1 Corinthians 3:12-15.\n\n3. With People who want to make a difference. 'Two are better than one, because they have a good return for their labor.' Ecclesiastes 4:9.",
+        "blanks": [
+          {
+            "id": "s4-6",
+            "before": "1. ",
+            "after": " make a difference.",
+            "answer": "I want to"
+          },
+          {
+            "id": "s4-7",
+            "before": "2. ",
+            "after": " that makes a difference.",
+            "answer": "Doing something"
+          },
+          {
+            "id": "s4-8",
+            "before": "3. ",
+            "after": " who want to make a difference.",
+            "answer": "With People"
+          }
+        ]
+      },
+      {
+        "heading": "To Begin Serving",
+        "body": "1. Complete the Dream Team application. Participate in a one-on-one conversation with one of our team members to make a personal connection to the team.",
+        "blanks": []
+      },
+      {
+        "heading": "Next Steps",
+        "body": "You will be contacted by a team leader soon with your next steps to begin serving with your team.\n\nCongratulations on your completion of Discover Track! You now have the tools you need to take your next steps on your journey to Encounter the Presence of God, Grow in your relationship with God, and Release your gifts from God. As you connect with community in Connect Groups and impact the lives of others by serving in your area of gifting, you will see your relationship with God and your perspective on life grow and change in amazing ways. We are excited for all that God is about to do in and through you!\n\nIf you haven't had a chance to complete our Membership Application & Covenant, this would be a good opportunity to do that.",
+        "blanks": []
+      }
+    ],
+    "dreamTeams": [
+      {
+        "name": "Administration",
+        "description": "Our team uses our gift of administration to support Spirit of Life teams by using computer skills, data entry, and attention to details. Age: 18+, Background check.",
+        "active": true
+      },
+      {
+        "name": "Building Support",
+        "description": "Our team focuses on the upkeep, cleaning, and preparing of the inside of our church building for services and midweek ministries.",
+        "active": true
+      },
+      {
+        "name": "Caring",
+        "description": "This team ministers to those in need in our church family through hospital & home visits, praying for the sick, and bringing encouragement to all that need it.",
+        "active": true
+      },
+      {
+        "name": "Connect Group Leaders/Hosts",
+        "description": "Leaders and Hosts are trained to facilitate Connect Groups and equipped to build relationships while helping group members grow in their walk with God. Connect Groups are hosted both in homes and on-site at Spirit of Life. Background check.",
+        "active": true
+      },
+      {
+        "name": "Discover Track",
+        "description": "Our team includes the class facilitator and hosts of Discover Track. The hosts are responsible for greeting guests and providing materials and assistance to those discovering their next steps at Spirit of Life.",
+        "active": true
+      },
+      {
+        "name": "Events",
+        "description": "Our team serves at conferences and church-wide events by setting up, decorating, facilitating meals and snacks, and tear down.",
+        "active": true
+      },
+      {
+        "name": "Freedom Ministry",
+        "description": "Our team assists and guides people into greater levels of emotional and spiritual healing. Training is required, Have to complete individual Freedom process.",
+        "active": true
+      },
+      {
+        "name": "Grounds Support",
+        "description": "Our team assists Spirit of Life's Maintenance Department with the upkeep and beautification of our church grounds and landscaping.",
+        "active": true
+      },
+      {
+        "name": "Host",
+        "description": "Our team brings a personal touch to our worship experiences by assisting with people's first impressions in the lobby. We do this through our Welcome Table, Greeters, and Coffee & Doughnut Station.",
+        "active": true
+      },
+      {
+        "name": "Intercessors",
+        "description": "Our team intercedes in prayer for the needs of the people in our church and community.",
+        "active": true
+      },
+      {
+        "name": "Prayer",
+        "description": "Our team provides prayer covering for services, teams, and ministries at Spirit of Life.",
+        "active": true
+      },
+      {
+        "name": "Sound & Media",
+        "description": "Our team assists in the production of the overall worship experience, using audio, lights, cameras, and other visual elements.",
+        "active": true
+      },
+      {
+        "name": "Spirit of Life Kids",
+        "description": "Our team invests in the lives of children through worship, Biblical teaching, prayer, hands-on activities, personal interactions, and games. We also facilitate the check-in process to ensure children are cared for effectively and efficiently. This includes Nursery, PreK Class, and 1st-4th grade Class. Age: 18+, Background check.",
+        "active": true
+      },
+      {
+        "name": "Spirit of Life Youth",
+        "description": "Our team helps serve in our Youth Ministry through Wednesday night Youth Group, camps, and conferences. Age: 18+, Background check.",
+        "active": true
+      },
+      {
+        "name": "Sunday Morning Support",
+        "description": "Our team works behind the scenes to maintain and support every area of our Sunday morning ministries. This includes communion elements, providing other products/materials, and baptism preparation.",
+        "active": true
+      },
+      {
+        "name": "Usher",
+        "description": "Our team assists people to their seats, facilitates the offering, and helps maintain a distraction-free service environment.",
+        "active": true
+      },
+      {
+        "name": "Worship",
+        "description": "Our team facilitates a powerful worship experience through vocals and instruments.",
+        "active": true
+      },
+      {
+        "name": "First Responders",
+        "description": "Our team of health care professionals and those with special certification serves by providing basic medical care in the event of an accident or emergency. Medical certification, Background check.",
+        "active": false
+      },
+      {
+        "name": "Outreach/Missions",
+        "description": "Our team plans and coordinates various outreaches both on our church property and in the city of Kearney and surrounding areas. This team also helps with ideas and planning when it comes to International and Local Missions support and short term missions trips. Background check.",
+        "active": false
+      },
+      {
+        "name": "Parking",
+        "description": "Our team serves as the first impression for those coming to Spirit of Life by welcoming people coming and leaving the property and by providing a safe and efficient parking experience. Age: 15+.",
+        "active": false
+      },
+      {
+        "name": "Shut Down",
+        "description": "Our team facilitates the shutting down of the building at Spirit of Life after Sunday services and other services throughout the year.",
+        "active": false
+      }
+    ]
+  }
+}
