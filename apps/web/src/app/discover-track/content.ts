@@ -127,6 +127,22 @@ export function driveViewUrl(fileId: string): string {
   return `https://drive.google.com/file/d/${fileId}/view`;
 }
 
+/**
+ * Direct media URL for a Drive video file. Unlike the /preview iframe, a
+ * native <video> element can play this without third-party cookies — the
+ * Drive preview player needs them and fails with a blank frame plus
+ * "unable to play video" in Chrome when they are blocked. The file must be
+ * shared anyone-with-the-link (all four teaching videos are).
+ */
+export function driveDirectVideoUrl(fileId: string): string {
+  return `https://drive.usercontent.google.com/download?id=${fileId}&export=download&confirm=t`;
+}
+
+/** Form for visitors who finish all four steps (8 of 8). Responses go to the
+ * church office's "Discover Track Completion (Responses)" Sheet. */
+export const COMPLETION_FORM_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLScIQJguxwQLXJBTNzoJobPhNjn6fCeUQGGj_dHMSW6C5xLe9w/viewform";
+
 /** One Google Form per step; responses land in the church office's Sheets. */
 export const FORM_LINKS: Record<StepNumber, string> = {
   1: "https://docs.google.com/forms/d/1exRKGPt_L26zpppYiRqEcfTmk6-jVQM-5qQDyCAZ7is/viewform",
