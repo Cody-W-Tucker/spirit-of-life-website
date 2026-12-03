@@ -13,10 +13,11 @@ import {
   ExternalLink,
   Mail,
   Phone,
+  Play,
   X,
 } from "lucide-react";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 import type {
   Blank,
@@ -27,9 +28,10 @@ import type {
 } from "./content";
 import {
   CHURCH_OFFICE,
+  COMPLETION_FORM_URL,
   content,
   DISC_SCALE,
-  drivePreviewUrl,
+  driveDirectVideoUrl,
   driveViewUrl,
   FORM_LINKS,
   getStep,
@@ -40,6 +42,26 @@ import {
 } from "./content";
 
 type View = "home" | "step1" | "step2" | "step3" | "step4" | "next";
+
+/** localStorage key for a visitor's Discover Track progress (8 points:
+ * 4 teaching videos + 4 manual sections). Survives reloads on the same
+ * device and browser; nothing is sent to the church until the visitor
+ * submits a form. */
+const STORAGE_KEY = "discover-track-progress-v1";
+
+interface SavedProgress {
+  blankAnswers?: Record<string, string>;
+  discAnswers?: Record<string, number>;
+  giftAnswers?: Record<string, number>;
+  purposeServe?: string;
+  purposeBy?: string;
+  declarationAffirmed?: boolean;
+  declarationName?: string;
+  declarationDate?: string;
+  selectedTeams?: string[];
+  watchedVideos?: Record<number, boolean>;
+  visitedNext?: boolean;
+}
 
 function normalizeAnswer(value: string): string {
   return value.trim().toLowerCase().replace(/\s+/g, " ");
@@ -574,6 +596,107 @@ function DreamTeams({
   );
 }
 
+/**
+ * Teaching video for a step, played with a native <video> element from the
+ * Drive file's direct media URL. The Drive /preview iframe used to fail in
+ * Chrome with a blank frame and "unable to play video" because the preview
+ * player needs third-party cookies; a plain media fetch does not, so this
+ * plays where the embed did not. Watching to the end (or past 90%) marks
+ * the video watched automatically; visitors who watch in Google Drive
+ * instead can tick the box by hand.
+ */
+function StepVideo({
+  step,
+  watched,
+  onWatchedChange,
+}: {
+  step: StepNumber;
+  watched: boolean;
+  onWatchedChange: (value: boolean) => void;
+}): React.JSX.Element {
+  const video = STEP_VIDEOS[step];
+  const [failed, setFailed] = useState(false);
+
+  const handleTimeUpdate = (
+    event: React.SyntheticEvent<HTMLVideoElement>,
+  ): void => {
+    const el = event.currentTarget;
+    if (!watched && el.duration > 0 && el.currentTime / el.duration >= 0.9) {
+      onWatchedChange(true);
+    }
+  };
+
+  return (
+    <div>
+      <div className="overflow-hidden rounded-xl bg-black shadow-md">
+        <div className="aspect-video w-full">
+          {failed ? (
+            <div className="flex size-full flex-col items-center justify-center gap-3 p-6 text-center">
+              <p className="text-sm font-medium text-white">
+                This video won&apos;t play here
+              </p>
+              <p className="text-sm text-white/70">
+                Watch it in Google Drive instead — it plays there.
+              </p>
+              <Button asChild variant="secondary" size="sm">
+                <Link
+                  href={driveViewUrl(video.fileId)}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <Play className="size-4" aria-hidden /> Watch on Google Drive
+                </Link>
+              </Button>
+            </div>
+          ) : (
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              src={driveDirectVideoUrl(video.fileId)}
+              title={video.title}
+              onEnded={() => onWatchedChange(true)}
+              onTimeUpdate={handleTimeUpdate}
+              onError={() => setFailed(true)}
+              className="size-full object-contain"
+            />
+          )}
+        </div>
+      </div>
+      <label className="mt-3 flex cursor-pointer items-start gap-3 rounded-lg border border-border bg-card p-4">
+        <input
+          type="checkbox"
+          checked={watched}
+          onChange={(event) => onWatchedChange(event.target.checked)}
+          className="mt-1 size-5 shrink-0 accent-primary"
+        />
+        {watched ? (
+          <span className="flex items-center gap-1 text-sm font-medium leading-6 text-green-700">
+            <Check className="size-4" aria-hidden /> I&apos;ve watched this
+            video
+          </span>
+        ) : (
+          <span className="text-sm leading-6">
+            I&apos;ve watched this video — tick the box when you&apos;re done,
+            or watch it in Google Drive below.
+          </span>
+        )}
+      </label>
+      <p className="mt-3 text-sm text-muted-foreground">
+        <Link
+          href={driveViewUrl(video.fileId)}
+          target="_blank"
+          rel="noreferrer"
+          className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
+        >
+          Open video in Google Drive{" "}
+          <ExternalLink className="size-3.5" aria-hidden />
+        </Link>
+      </p>
+    </div>
+  );
+}
+
 function StepPager({
   step,
   onNavigate,
@@ -661,6 +784,9 @@ function StepView({
   onBlankChange,
   graded,
   onCheck,
+  videoWatched,
+  onVideoWatchedChange,
+  manualComplete,
   discAnswers,
   onDiscChange,
   giftAnswers,
@@ -684,6 +810,9 @@ function StepView({
   onBlankChange: (id: string, value: string) => void;
   graded: boolean;
   onCheck: () => void;
+  videoWatched: boolean;
+  onVideoWatchedChange: (value: boolean) => void;
+  manualComplete: boolean;
   discAnswers: Record<string, number>;
   onDiscChange: (id: string, value: number) => void;
   giftAnswers: Record<string, number>;
@@ -705,10 +834,9 @@ function StepView({
   const stepData = getStep(step);
   const stepMeta = STEPS.find((s) => s.number === step) ?? STEPS[0];
   const blanks = getStepBlanks(step);
-  const video = STEP_VIDEOS[step];
 
   return (
-    <div className="grid h-dvh grid-rows-[auto_minmax(0,1fr)] lg:block lg:h-auto">
+    <div className="grid h-screen grid-rows-[auto_minmax(0,1fr)] supports-[height:100dvh]:h-dvh lg:block lg:h-auto">
       <div className="container-spacing container mx-auto max-w-7xl pt-6 lg:pt-10">
         <Button variant="ghost" size="sm" onClick={() => onNavigate("home")}>
           <ArrowLeft className="size-4" aria-hidden /> All steps
@@ -721,33 +849,35 @@ function StepView({
           <p className="mt-3 max-w-3xl text-lg text-muted-foreground">
             {stepData.intro}
           </p>
+          <p className="mt-3 text-sm font-medium">
+            {videoWatched ? (
+              <span className="inline-flex items-center gap-1 text-green-700">
+                <Check className="size-4" aria-hidden /> Video watched
+              </span>
+            ) : (
+              <span className="text-muted-foreground">
+                Video not watched yet
+              </span>
+            )}
+            <span className="mx-2 text-muted-foreground">·</span>
+            {manualComplete ? (
+              <span className="inline-flex items-center gap-1 text-green-700">
+                <Check className="size-4" aria-hidden /> Manual complete
+              </span>
+            ) : (
+              <span className="text-muted-foreground">Manual in progress</span>
+            )}
+          </p>
         </div>
       </div>
 
       <div className="grid min-h-0 grid-rows-[auto_minmax(0,1fr)] lg:mx-auto lg:mt-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:grid-rows-none lg:gap-10 lg:px-6 lg:pb-16 lg:max-w-7xl">
         <div className="container-spacing px-4 pt-6 lg:sticky lg:top-24 lg:self-start lg:px-0 lg:pt-0">
-          <div className="overflow-hidden rounded-xl bg-muted shadow-md">
-            <div className="aspect-video w-full">
-              <iframe
-                src={drivePreviewUrl(video.fileId)}
-                title={video.title}
-                allow="autoplay; fullscreen"
-                allowFullScreen
-                className="size-full border-0"
-              />
-            </div>
-          </div>
-          <p className="mt-3 text-sm text-muted-foreground">
-            <Link
-              href={driveViewUrl(video.fileId)}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 font-medium text-primary hover:underline"
-            >
-              Open video in Google Drive{" "}
-              <ExternalLink className="size-3.5" aria-hidden />
-            </Link>
-          </p>
+          <StepVideo
+            step={step}
+            watched={videoWatched}
+            onWatchedChange={onVideoWatchedChange}
+          />
         </div>
 
         <div className="container-spacing min-h-0 overflow-y-auto px-4 pb-10 pt-6 lg:overflow-visible lg:px-0 lg:pb-0 lg:pt-0">
@@ -795,6 +925,29 @@ function StepView({
   );
 }
 
+/** Shown when a visitor has finished all 8 points — 4 videos + 4 manual
+ * sections — inviting them to tell the church office via the completion form. */
+function CompletionBanner(): React.JSX.Element {
+  return (
+    <div className="rounded-3xl bg-primary px-4 py-12 text-center text-primary-foreground shadow-sm md:px-8">
+      <h2 className="heading-2 text-primary-foreground">
+        You finished Discover Track!
+      </h2>
+      <p className="mx-auto mt-3 max-w-2xl text-lg text-primary-foreground/90">
+        You watched all four teaching videos and completed all four manual
+        sections. Let the church office know so we can celebrate with you and
+        help you take your next step.
+      </p>
+      <Button asChild variant="secondary" size="lg" className="mt-8">
+        <Link href={COMPLETION_FORM_URL} target="_blank" rel="noreferrer">
+          Tell the church office you finished
+          <ExternalLink className="size-4" aria-hidden />
+        </Link>
+      </Button>
+    </div>
+  );
+}
+
 function SubmitForms(): React.JSX.Element {
   return (
     <section aria-labelledby="submit-heading" className="section-spacing-tight">
@@ -829,8 +982,10 @@ function SubmitForms(): React.JSX.Element {
 
 function NextStepsView({
   onNavigate,
+  allComplete,
 }: {
   onNavigate: (view: View) => void;
+  allComplete: boolean;
 }): React.JSX.Element {
   return (
     <div className="section-spacing">
@@ -846,6 +1001,11 @@ function NextStepsView({
           You&apos;ve walked through all four steps of Discover Track.
           Here&apos;s how to take the next step:
         </p>
+        {allComplete && (
+          <div className="mt-8">
+            <CompletionBanner />
+          </div>
+        )}
         <ol className="mt-8 grid gap-4">
           <li className="rounded-xl border border-border bg-card p-6">
             <p className="flex items-center gap-3 font-semibold">
@@ -935,7 +1095,80 @@ export function DiscoverTrackClient(): React.JSX.Element {
   const [declarationDate, setDeclarationDate] = useState("");
   const [selectedTeams, setSelectedTeams] = useState<string[]>([]);
   const [visitedNext, setVisitedNext] = useState(false);
+  const [watchedVideos, setWatchedVideos] = useState<Record<number, boolean>>(
+    {},
+  );
+  const [hydrated, setHydrated] = useState(false);
   const [copied, setCopied] = useState(false);
+
+  // Restore saved progress once on mount (client-only: localStorage is not
+  // available during server rendering). Reading it during render would
+  // mismatch the server-rendered HTML, so the effect is intentional.
+  /* eslint-disable react-hooks/set-state-in-effect */
+  useEffect(() => {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const saved = JSON.parse(raw) as SavedProgress;
+        if (saved.blankAnswers) setBlankAnswers(saved.blankAnswers);
+        if (saved.discAnswers) setDiscAnswers(saved.discAnswers);
+        if (saved.giftAnswers) setGiftAnswers(saved.giftAnswers);
+        if (saved.purposeServe !== undefined)
+          setPurposeServe(saved.purposeServe);
+        if (saved.purposeBy !== undefined) setPurposeBy(saved.purposeBy);
+        if (saved.declarationAffirmed !== undefined)
+          setDeclarationAffirmed(saved.declarationAffirmed);
+        if (saved.declarationName !== undefined)
+          setDeclarationName(saved.declarationName);
+        if (saved.declarationDate !== undefined)
+          setDeclarationDate(saved.declarationDate);
+        if (saved.selectedTeams) setSelectedTeams(saved.selectedTeams);
+        if (saved.watchedVideos) setWatchedVideos(saved.watchedVideos);
+        if (saved.visitedNext !== undefined) setVisitedNext(saved.visitedNext);
+      }
+    } catch {
+      // Corrupt or unavailable saved progress — start fresh.
+    }
+    setHydrated(true);
+  }, []);
+  /* eslint-enable react-hooks/set-state-in-effect */
+
+  // Save progress on every change (only after the saved copy has loaded, so
+  // the first render never wipes it).
+  useEffect(() => {
+    if (!hydrated) return;
+    try {
+      const saved: SavedProgress = {
+        blankAnswers,
+        discAnswers,
+        giftAnswers,
+        purposeServe,
+        purposeBy,
+        declarationAffirmed,
+        declarationName,
+        declarationDate,
+        selectedTeams,
+        watchedVideos,
+        visitedNext,
+      };
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+    } catch {
+      // Storage full or unavailable — progress just lasts for this visit.
+    }
+  }, [
+    hydrated,
+    blankAnswers,
+    discAnswers,
+    giftAnswers,
+    purposeServe,
+    purposeBy,
+    declarationAffirmed,
+    declarationName,
+    declarationDate,
+    selectedTeams,
+    watchedVideos,
+    visitedNext,
+  ]);
 
   const navigate = (next: View): void => {
     if (next === "next") setVisitedNext(true);
@@ -966,10 +1199,15 @@ export function DiscoverTrackClient(): React.JSX.Element {
     return blanksDone;
   };
 
-  const completedSteps = (STEPS.map((s) => s.number) as StepNumber[]).filter(
-    (n) => stepComplete(n),
-  ).length;
-  const progress = Math.round((completedSteps / 4) * 100);
+  const videoComplete = (n: StepNumber): boolean => watchedVideos[n] === true;
+
+  const completedCount = (STEPS.map((s) => s.number) as StepNumber[]).reduce(
+    (total, n) =>
+      total + (stepComplete(n) ? 1 : 0) + (videoComplete(n) ? 1 : 0),
+    0,
+  );
+  const allComplete = completedCount === 8;
+  const progress = Math.round((completedCount / 8) * 100);
 
   const discTotals = useMemo(() => {
     const sums: Record<DiscTrait, number> = { D: 0, I: 0, S: 0, C: 0 };
@@ -997,6 +1235,9 @@ export function DiscoverTrackClient(): React.JSX.Element {
     for (const n of [1, 2, 3, 4] as StepNumber[]) {
       const stepData = getStep(n);
       lines.push(`${STEPS[n - 1]?.tag} — ${stepData.title}`);
+      lines.push(
+        `  Teaching video: ${videoComplete(n) ? "watched" : "not watched yet"}`,
+      );
       for (const blank of getStepBlanks(n)) {
         const value = blankAnswers[blank.id] ?? "";
         lines.push(
@@ -1072,7 +1313,7 @@ export function DiscoverTrackClient(): React.JSX.Element {
   };
 
   if (view === "next") {
-    return <NextStepsView onNavigate={navigate} />;
+    return <NextStepsView onNavigate={navigate} allComplete={allComplete} />;
   }
 
   if (view !== "home") {
@@ -1088,6 +1329,11 @@ export function DiscoverTrackClient(): React.JSX.Element {
         onCheck={() =>
           setGradedSteps((current) => ({ ...current, [step]: true }))
         }
+        videoWatched={videoComplete(step)}
+        onVideoWatchedChange={(value) =>
+          setWatchedVideos((current) => ({ ...current, [step]: value }))
+        }
+        manualComplete={stepComplete(step)}
         discAnswers={discAnswers}
         onDiscChange={(id, value) =>
           setDiscAnswers((current) => ({ ...current, [id]: value }))
@@ -1130,7 +1376,7 @@ export function DiscoverTrackClient(): React.JSX.Element {
             <div className="flex items-center justify-between text-sm">
               <span className="font-medium">Your progress</span>
               <span className="text-muted-foreground">
-                {completedSteps} of 4 steps complete
+                {completedCount} of 8 complete
               </span>
             </div>
             <div
@@ -1146,6 +1392,10 @@ export function DiscoverTrackClient(): React.JSX.Element {
                 style={{ width: `${progress}%` }}
               />
             </div>
+            <p className="mt-2 text-sm text-muted-foreground">
+              Four teaching videos and four manual sections — your progress is
+              saved on this device.
+            </p>
           </div>
         </div>
       </section>
@@ -1158,7 +1408,9 @@ export function DiscoverTrackClient(): React.JSX.Element {
           <div className="grid gap-4 md:grid-cols-2">
             {STEPS.map((step) => {
               const stepData = getStep(step.number);
-              const done = stepComplete(step.number);
+              const videoDone = videoComplete(step.number);
+              const manualDone = stepComplete(step.number);
+              const done = videoDone && manualDone;
               return (
                 <article
                   key={step.number}
@@ -1175,6 +1427,10 @@ export function DiscoverTrackClient(): React.JSX.Element {
                   <h2 className="heading-3 mt-4">{stepData.title}</h2>
                   <p className="mt-2 leading-relaxed text-muted-foreground">
                     {stepData.intro}
+                  </p>
+                  <p className="mt-3 text-sm text-muted-foreground">
+                    Video: {videoDone ? "watched" : "not watched yet"} · Manual:{" "}
+                    {manualDone ? "complete" : "in progress"}
                   </p>
                   <Button
                     className="mt-5"
@@ -1213,6 +1469,17 @@ export function DiscoverTrackClient(): React.JSX.Element {
           </div>
         </div>
       </section>
+
+      {allComplete && (
+        <section
+          aria-label="Discover Track complete"
+          className="section-spacing-tight"
+        >
+          <div className="container mx-auto max-w-4xl px-4 md:px-6">
+            <CompletionBanner />
+          </div>
+        </section>
+      )}
 
       <section
         aria-labelledby="summary-heading"
